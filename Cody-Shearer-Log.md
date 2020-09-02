@@ -6,4 +6,4 @@
 * Investigated use of [XMLHttpRequest, fetch, Axios, and jQuery for making api calls](https://levelup.gitconnected.com/all-possible-ways-of-making-an-api-call-in-plain-javascript-c0dee3c11b8b). Decided to use [Axios](https://github.com/axios/axios).
 * Researched small-business - their business structure, profit margins, target demographic, etc.
 * Identified a stakeholders in our app (business owner), along with their goals, expectations and problems.
-* Wrote Persona for a store owner - Dillan Hodge.
+* Wrote persona for a store owner - Dillan Hodge.

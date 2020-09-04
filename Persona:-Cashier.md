@@ -1,5 +1,5 @@
 # Persona - Cashier
-![](https://github.com/SCCapstone/EZBag/blob/master/Wiki/images/3.png)
+![cashier](https://github.com/SCCapstone/EZBag/blob/master/Wiki/images/3.png)
 - Name: Josh Young
 - Age: 20 years old
 - Income: $27k

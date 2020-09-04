@@ -13,7 +13,3 @@
 12. As Alberto Cole, a customer, I would like an app that allows me to search for products in the store, find category best sellers, and filter by price to make the best buying decisions.
 13. As Alberto Cole, a customer, I wish I could reduce contact with cashiers in smaller establishments the way you can in bigger stores like Walmart and Target.
 
-- Do they reflect important part of the app’s functionality?
-Yes
-- Is some important functionality missing from the user stories?
-No

@@ -8,5 +8,10 @@
 * Milestones
     * [Project Description](https://github.com/SCCapstone/EZBag/wiki/Project-Description)
     * [Team Organization](https://github.com/SCCapstone/EZBag/wiki/Team-Organization)
+    * Personas
+        * [Cashier](https://github.com/SCCapstone/EZBag/wiki/Persona:-Cashier)
+        * [Customer](https://github.com/SCCapstone/EZBag/wiki/Persona:-Customer)
+        * [Loss Prevention](https://github.com/SCCapstone/EZBag/wiki/Persona:-Loss-Prevention)
+        * [Store Owner](https://github.com/SCCapstone/EZBag/wiki/Persona:-Store-Owner)
     * [User Stories](https://github.com/SCCapstone/EZBag/wiki/User-Stories)
 

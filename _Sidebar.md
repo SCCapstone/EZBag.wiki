@@ -1,0 +1,12 @@
+* [Home](https://github.com/SCCapstone/EZBag/wiki)
+* Personal Logs
+    * [Blake T. Edwards](https://github.com/SCCapstone/EZBag/wiki/Blake-T.-Edwards-Log)
+    * [Brendan Curran](https://github.com/SCCapstone/EZBag/wiki/Brendan-Curran-Log)
+    * [Brendan Reidy](https://github.com/SCCapstone/EZBag/wiki/Brendan-Reidy-Log)
+    * [Charles W Almond](https://github.com/SCCapstone/EZBag/wiki/Charles-W-Almond-Log)
+    * [Cody Shearer](https://github.com/SCCapstone/EZBag/wiki/Cody-Shearer-Log)
+* Milestones
+    * [Project Description](https://github.com/SCCapstone/EZBag/wiki/Project-Description)
+    * [Team Organization](https://github.com/SCCapstone/EZBag/wiki/Team-Organization)
+    * [User Stories](https://github.com/SCCapstone/EZBag/wiki/User-Stories)
+

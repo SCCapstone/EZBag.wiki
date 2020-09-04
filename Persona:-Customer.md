@@ -1,3 +1,4 @@
+## Alberto Cole
 ![customer](https://github.com/SCCapstone/EZBag/blob/master/Wiki/images/2.png)
 - Name: Alberto Cole
 - Age: 28 years old

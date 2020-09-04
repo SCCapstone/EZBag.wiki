@@ -10,6 +10,6 @@
 9. As Josh Young, cashier, I would like to spend more time stocking the store instead of waiting on customers at the cashier.
 10. As Alberto Cole, a customer, I want an app that allows me to quickly grab and scan my items enabling me to leave the store without getting held up in a line.
 11. As Alberto Cole, a customer, I want to easily checkout without manually entering any payment information. 
-12. As Alberto Cole, a customer, I would like an app that allows me to search for products in the store, find category best sellers, and filter by price to make the best buying decisions.
+12. As Alberto Cole, a customer, I would like a frictionless app that allows me to search for products in the store, find category best sellers, and filter by price to make the best buying decisions.
 13. As Alberto Cole, a customer, I wish I could reduce contact with cashiers in smaller establishments the way you can in bigger stores like Walmart and Target.
 

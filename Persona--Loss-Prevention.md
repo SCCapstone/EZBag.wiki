@@ -1,4 +1,4 @@
-Frederick Kelley 
+Frederick Kelley- Loss Prevention
 * Age: 45 years old
 * Income: $45k
 * Education: High School, Bachelors of Arts in Criminal Justice

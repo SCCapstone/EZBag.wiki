@@ -1,4 +1,4 @@
-# Dillan Hodge - Store Owner
+## Dillan Hodge
 ![Picture of Dillan Hodge](https://github.com/SCCapstone/EZBag/blob/master/Wiki/images/4.png)
 
 - Age: 35 year old

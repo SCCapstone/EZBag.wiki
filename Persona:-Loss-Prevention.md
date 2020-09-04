@@ -1,4 +1,5 @@
 ![](https://github.com/SCCapstone/EZBag/blob/master/Wiki/images/1.png)
+
 Frederick Kelley
 - Age: 45 years old
 - Income: $45k

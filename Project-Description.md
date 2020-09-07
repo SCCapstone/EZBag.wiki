@@ -5,7 +5,7 @@ Scan-and-go is a form of self-checkout which has recently been growing in popula
 While scan-and-go streamlines the shopping experience, and can thus increase sales, scan-and-go requires R&D costs that are too expensive for small-box stores. 
 
 ### Our Solution
-EZBag will be a free scan-and-go web application (HTML/CS/Js/WASM) service targeted at small-box stores which cannot afford to implement such a service by themselves. The goal of this project is to create a minimum viable product that will satisfy the requirements of the following user experience flow:
+EZBag will be a free scan-and-go web application (HTML/CSS/Js/WASM) service targeted at small-box stores which cannot afford to implement such a service by themselves. The goal of this project is to create a minimum viable product that will satisfy the requirements of the following user experience flow:
 
 - Scan a QR code at the store entrance to open the ezbag web app
 - Enable camera permissions

@@ -30,6 +30,8 @@ EZBag will be a free scan-and-go web application (HTML/CSS/Js/WASM) service targ
 - Frontend
   - HTML, CSS
   - Vanilla Javascript
-  - NodeJs
-    - [Scandit SDK](https://www.scandit.com/developers/)
+  - Barcode Scanner
+    - NodeJs : [Scandit SDK](https://www.scandit.com/developers/)
+
+
 

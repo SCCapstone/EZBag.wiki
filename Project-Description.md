@@ -25,11 +25,20 @@ EZBag will be a free scan-and-go web application (HTML/CSS/Js/WASM) service targ
 
 ### Architecture
 - Backend
-  - Firebase realtime database
-  - Jersey REST API
+  - Database  
+    - Firebase realtime database
+  - REST API 
+    - [Jersey](https://eclipse-ee4j.github.io/jersey/)
+  - Payment Processing
+    - Apple Pay
+    - Google Pay
 - Frontend
-  - HTML, CSS
-  - Vanilla Javascript
+  - Analytics
+    - Google Analytics
+  - Design Components  
+    - HTML, CSS
+  - Logic and API
+    - Vanilla Javascript
   - Barcode Scanner
     - [Scandit SDK](https://www.scandit.com/developers/) : NodeJs
 

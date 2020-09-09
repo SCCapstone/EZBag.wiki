@@ -22,3 +22,14 @@ EZBag will be a free scan-and-go web application (HTML/CSS/Js/WASM) service targ
   - --> Checkout via Google Pay
 - Display QR code digital receipt
 - Display input form for email and/or phone number to send the digital receipt to the customer.
+
+### Architecture
+- Backend
+  - Firebase realtime database
+  - Jersey REST API
+- Frontend
+  - HTML, CSS
+  - Vanilla Javascript
+  - NodeJs
+    - [Scandit SDK](https://www.scandit.com/developers/)
+

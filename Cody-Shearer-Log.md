@@ -1,3 +1,8 @@
+### Sep 7, 2020 - Sep 13, 2020
+* Reviewed and provided feedback for Blake's figma design
+* Closed #11
+* Created and pushed branch for future front-end design
+
 ### Aug 28, 2020 - Sep 6, 2020
 * Started personal log. 
 * Added Milestones to repo. 

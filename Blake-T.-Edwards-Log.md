@@ -5,6 +5,6 @@
 - Created Figma designs for all web app views, created interactive demo with design to run on iPhone 8 browser, completed personas and user stories with team
 
 ## September 6th - September 13th
-
+- Created final design templates. Created Jersey RESTful API for web app. Created MongoDB Connector. Collected 100 barcode to product-information mappings. Created barcode scanner that calls backend product lookup service. 
 
 

@@ -11,6 +11,7 @@
 - By Wednesday:
   - Complete Design Milestone
 - By Monday:
+  - Error checking for all API endpoints
   - Script the 4 design templates. Outline all javascript methods for each view (Js alert functions for each button).
   - Outline all API endpoints, what to submit to each, what to expect back from each.
   - Apple Pay backend verification. Google Pay backend verification. 

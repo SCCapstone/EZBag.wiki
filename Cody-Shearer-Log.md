@@ -1,3 +1,7 @@
+### Sep 14, 2020 - Sep 21, 2020
+* Researched systems of guidelines for UI, settled on [Material Design Components for Web](https://material.io/develop/web)
+* Began making primitive view for shopping cart
+
 ### Sep 7, 2020 - Sep 13, 2020
 * Reviewed and provided feedback for Blake's figma design
 * Closed #11

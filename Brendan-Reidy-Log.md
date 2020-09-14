@@ -6,3 +6,10 @@
 ## August 31st - September 6th
 * Helped team members install dependencies
 * Created POST example for webapp
+
+## September 7th - September 14th
+* Setup mongo DB
+* Setup database service
+* Setup API route for getting items by barcode
+* Setup properties file for storing database information
+* Setup startup service

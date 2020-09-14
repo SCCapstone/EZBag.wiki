@@ -36,7 +36,7 @@ EZBag will be a free scan-and-go web application (HTML/CSS/Js/WASM) service targ
   - Analytics
     - Google Analytics
   - Design Components  
-    - HTML, CSS
+    - HTML, CSS, [Material](https://material.io/develop/web)
   - Logic and API
     - Vanilla Javascript
   - Barcode Scanner

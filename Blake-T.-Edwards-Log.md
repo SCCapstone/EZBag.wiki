@@ -8,7 +8,8 @@
 - Created final design templates. Created Jersey RESTful API for web app. Created MongoDB Connector. Collected 100 barcode to product-information mappings. Created barcode scanner that calls backend product lookup service. 
 
 ## September 13th - September 20th
-- Apple Pay backend verification. Google Pay backend verification. Script the 4 design templates.
+- Script the 4 design templates. Outline all javascript methods for each view (Js alert functions for each button). 
+- Apple Pay backend verification. Google Pay backend verification. 
 
 
 

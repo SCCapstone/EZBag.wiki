@@ -1,6 +1,9 @@
-**September 7th - September 13th**
-* Created branch for front end 
+**September 14th - September 20th**
+* Started 
 
+**September 7th - September 13th**
+* Created my own branch for front-end design
+* Provided feedback for the figma app design by Blake
 
 **August 28th - September 6th**
 * Started my personal log

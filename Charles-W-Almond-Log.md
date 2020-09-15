@@ -1,5 +1,5 @@
 **September 14th - September 20th**
-* Started 
+* Started creating the basic scanner view
 
 **September 7th - September 13th**
 * Created my own branch for front-end design

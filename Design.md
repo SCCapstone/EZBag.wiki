@@ -46,3 +46,6 @@ This view will be displayed to the user when they are preparing to pay for the i
 * This view is shown to the user when they have successfully paid for their items
 * The user can enter their phone number and or email for a text/email receipt
 ![Scanner View](https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/4.png)
+
+## View Flow
+![Scanner View](https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/flow.png)

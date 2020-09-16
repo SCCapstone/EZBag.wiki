@@ -1,4 +1,4 @@
-# Webapp Design
+# EZBag Webapp Design
 
 ## User Experience Flow
 - Scan a QR code at the store entrance to open the EZBag web app

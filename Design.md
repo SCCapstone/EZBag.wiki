@@ -24,6 +24,7 @@ This view will be displayed to the user when they are preparing to pay for the i
 
 * List View: this view will contain a list of items in the cart, separated into “cards.” Each card will contain the item’s description, price, and quantity.
 * Pay View: this view will contain the sum total of items in the cart, along with payment options. For the time-being, we will support google pay and apple apple for checkout.
+
 ![Scanner View](https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/3.png)
 
 

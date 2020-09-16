@@ -15,6 +15,7 @@
     - Press the "Send" button to send the receipt to email/phone
 
 
+## App Views
 ### Product Scanner View
 * This screen is a full camera view with blue bar used to scan the barcode of any given product. 
 * Once you scan an item, the scanned product view will pop up that allows you to edit the amount of products you want and confirm or cancel. 

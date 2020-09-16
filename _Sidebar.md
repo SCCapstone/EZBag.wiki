@@ -14,4 +14,7 @@
         * [Loss Prevention](https://github.com/SCCapstone/EZBag/wiki/Persona:-Loss-Prevention)
         * [Store Owner](https://github.com/SCCapstone/EZBag/wiki/Persona:-Store-Owner)
     * [User Stories](https://github.com/SCCapstone/EZBag/wiki/User-Stories)
+    * [Design](https://github.com/SCCapstone/EZBag/wiki/Design)
+
+
 

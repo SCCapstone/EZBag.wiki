@@ -1,4 +1,5 @@
 ### Sep 14, 2020 - Sep 21, 2020
+* Finished [MDC-101 Web Tutorial](https://codelabs.developers.google.com/codelabs/mdc-101-web/)
 * Updated image formatting on ["design" wiki page](https://github.com/SCCapstone/EZBag/wiki/Design). See [this gist comment](https://gist.github.com/DavidWells/7d2e0e1bc78f4ac59a123ddf8b74932d#gistcomment-3456611) for details on clearing image alignment.
 * Created description of cart checkout view on design wiki page.
 * Researched systems of guidelines for UI. Settled on [Material Design Components for Web](https://material.io/develop/web) and updated project description wiki to reflect this.

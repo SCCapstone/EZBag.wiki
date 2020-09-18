@@ -6,3 +6,7 @@
 # Sept 7 - Sept 13
 ## -Worked with team on finalizing designs
 ## -Established git branch
+# Sept 14 - Sept 20
+## -Discussed final changes for design milestone
+## -Wrote cart view design page description
+## -Worked with team to pick final color schemes

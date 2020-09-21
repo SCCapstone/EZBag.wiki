@@ -1,3 +1,5 @@
+## [Personal Research Repo](https://github.com/SCCapstone/m3-cwalmond)
+
 **September 14th - September 20th**
 * Started creating the basic view for the scanner page
 * Worked with team to improve the design along with its color scheme

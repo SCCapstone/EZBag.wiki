@@ -1,5 +1,4 @@
-Research repo:
-https://github.com/SCCapstone/m3-BrendanCReidy
+## [Personal Research Repo](https://github.com/SCCapstone/m3-BrendanCReidy)
 
 ## August 23st - September 30th
 * Created Jersey Maven repo for webapp

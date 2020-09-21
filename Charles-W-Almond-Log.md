@@ -1,5 +1,6 @@
 **September 14th - September 20th**
 * Started creating the basic view for the scanner page
+* Worked with team to improve the design along with its color scheme
 
 **September 7th - September 13th**
 * Created my own branch for front-end design

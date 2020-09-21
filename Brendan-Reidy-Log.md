@@ -13,3 +13,7 @@
 * Setup API route for getting items by barcode
 * Setup properties file for storing database information
 * Setup startup service
+
+## September 15th - September 21st
+* Worked on design milestone
+* Created scanned item view

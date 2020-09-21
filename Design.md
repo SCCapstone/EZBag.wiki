@@ -51,12 +51,13 @@ ___
 
 ___
 
-
 ## View Flow
 ![Scanner View](https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/flow.png)
 
 ## Color Scheme
-- color scheme info here
+- \#FAFAFA - clickable buttons
+- \#E0E0E0 - widget / card backgrounds
+- \#000000 - text
 
 ## User Experience Flow
 - Scan a QR code at the store entrance to open the EZBag web app

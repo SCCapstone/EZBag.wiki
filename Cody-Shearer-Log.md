@@ -1,3 +1,5 @@
+## [Personal Research Repo](https://github.com/SCCapstone/m3-CJShearer/)
+
 ### Sep 14, 2020 - Sep 21, 2020
 * Reviewed and altered color scheme and UI choices with Blake
 * Finished [MDC-101 Web Tutorial](https://codelabs.developers.google.com/codelabs/mdc-101-web/)

@@ -1,3 +1,6 @@
+Research repo:
+https://github.com/SCCapstone/m3-BrendanCReidy
+
 ## August 23st - September 30th
 * Created Jersey Maven repo for webapp
 * Created instructions for installing TomCat

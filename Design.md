@@ -55,6 +55,9 @@ ___
 ## View Flow
 ![Scanner View](https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/flow.png)
 
+## Color Scheme
+- color scheme info here
+
 ## User Experience Flow
 - Scan a QR code at the store entrance to open the EZBag web app
 - Enable camera permissions

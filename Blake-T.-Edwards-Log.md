@@ -15,6 +15,8 @@
 ## September 20th - September 27th
 - Create Digital Ocean server, get SSL certificate, and create Apple Pay sand box with Stripe
 
+## September 27th - October 4th
+- 
 
 
 

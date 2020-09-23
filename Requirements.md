@@ -1,4 +1,4 @@
-### Ranked Requirements: order they need to be completed (User Experience Flow Order)
+### Ranked Requirements: order in which they need to be completed (User Experience Flow Order)
 
 1. [Scanner view](https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/1.png)
     1. User can scan product barcode

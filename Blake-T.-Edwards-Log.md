@@ -13,7 +13,7 @@
 - Completed Design Milestone: finalized Figma designs, wrote descriptions for each app view, created color palette, added payload error checking for API endpoints, created Scanner view, working towards product card popup view on scan, outlined all needed API endpoints and what each expects
 
 ## September 20th - September 27th
-- Create Digital Ocean server, get SSL certificate, and create Apple Pay sand box with Stripe
+- Finish Personal Research Milestone: Create Digital Ocean server, get SSL certificate, and create Apple Pay sand box with Stripe
 
 ## September 27th - October 4th
 - 

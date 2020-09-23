@@ -19,3 +19,11 @@
 ## September 15th - September 21st
 * Worked on design milestone
 * Created scanned item view
+
+##September 22nd - September September 29th
+* Selected features for independent research milestone:
+    * [Display unique cart ID](https://github.com/SCCapstone/EZBag/issues/19)
+    * [User can enter email or phone number to receive a digital receipt](https://github.com/SCCapstone/EZBag/issues/21)
+    * [Send SMS functionality [connect to SMS / messaging API]](https://github.com/SCCapstone/EZBag/issues/22)
+    * [Send email functionality [connect to SMTP server]](https://github.com/SCCapstone/EZBag/issues/23)
+    * [Add contact info and customer cart to database](https://github.com/SCCapstone/EZBag/issues/25)

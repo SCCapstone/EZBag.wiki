@@ -5,9 +5,9 @@
 
 Requirements:
 1. Scanner view</br>
-  1.1User can scan product barcode
-  1.2 User can go to checkout cart view
-  1.3 View the subtotal of your cart
+  1. User can scan product barcode
+  2. User can go to checkout cart view
+  3. View the subtotal of your cart
 2. Product card view
   2.1 User can hide card view
   2.2 User can increment / decrement product quantity count

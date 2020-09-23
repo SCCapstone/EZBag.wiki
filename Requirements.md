@@ -4,7 +4,7 @@
 
 
 Requirements:
-1. Scanner view
+1. Scanner view</br>
   1.1User can scan product barcode
   1.2 User can go to checkout cart view
   1.3 View the subtotal of your cart

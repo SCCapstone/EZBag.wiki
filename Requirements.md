@@ -5,9 +5,9 @@
     2. User can go to checkout cart view
     3. View the subtotal of your cart
 2. [Product card view](https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/2.png)
-    1. (User can hide card view)[https://github.com/SCCapstone/EZBag/issues/26]
-    2. (User can increment / decrement product quantity count)[https://github.com/SCCapstone/EZBag/issues/27]
-    3. (Can confirm product addition to cart)[https://github.com/SCCapstone/EZBag/issues/28]
+    1. [User can hide card view](https://github.com/SCCapstone/EZBag/issues/26)
+    2. [User can increment / decrement product quantity count](https://github.com/SCCapstone/EZBag/issues/27)
+    3. [Can confirm product addition to cart](https://github.com/SCCapstone/EZBag/issues/28]
         1. Store added product in browser local storage / cookies (to be determined)
 3. [Checkout cart view](https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/3.png)
     1. View list of scanned products (name, cost, quantity)

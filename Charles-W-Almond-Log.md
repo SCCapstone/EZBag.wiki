@@ -1,4 +1,4 @@
-## [Personal Research Repo](https://github.com/SCCapstone/m3-cwalmond)
+## [Personal Research Repo](https://github.com/SCCapstone/m3-cwalmond): Increment and Decrement product quantity count
 
 **September 14th - September 20th**
 * Started creating the basic view for the scanner page

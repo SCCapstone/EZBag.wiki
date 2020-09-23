@@ -1,6 +1,6 @@
 ### Ranked Requirements: order they need to be completed (User Experience Flow Order)
 
-1. Scanner view</br>
+1. (Scanner view)[https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/1.png]
     1. User can scan product barcode
     2. User can go to checkout cart view
     3. View the subtotal of your cart

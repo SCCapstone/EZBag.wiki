@@ -9,12 +9,15 @@
     2. [User can increment / decrement product quantity count](https://github.com/SCCapstone/EZBag/issues/27)
     3. [Can confirm product addition to cart](https://github.com/SCCapstone/EZBag/issues/28)
         1. Store added product in browser local storage / cookies (to be determined)
-3. [Checkout cart view](https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/3.png)
-    1. View list of scanned products (name, cost, quantity)
-        1. Query local storage for product list
-    2. See the total cost of the items in their cart
-        1. Query local storage for total cart cost 
-    3. Checkout and pay for cart
+3. [Cart Checkout View](https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/3.png)
+    1. [Display list of scanned products](https://github.com/SCCapstone/EZBag/issues/29)
+        1. Front-end framework for generating list given list of items with attributes {name, cost, quantity}
+        2. Query local storage for product list
+        3. Generate list from resulting query
+    2. [Display the total cost of items in the cart](https://github.com/SCCapstone/EZBag/issues/30)
+        1. Query local storage for total cost
+        2. Display total cost from query
+    3. [Checkout and pay for cart](https://github.com/SCCapstone/EZBag/issues/31)
         1. Submit cart object to server to calculate price for payment methods (Apple Pay / Google Pay)
 4. [Checkout view](https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/3.png)
     1. [Display unique cart ID](https://github.com/SCCapstone/EZBag/issues/19)

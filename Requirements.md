@@ -1,4 +1,4 @@
-### Requirements in order they need to be completed (User Experience Flow Order)
+### Ranked Requirements: order they need to be completed (User Experience Flow Order)
 
 1. Scanner view</br>
     1. User can scan product barcode

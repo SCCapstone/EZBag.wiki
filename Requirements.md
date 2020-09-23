@@ -17,8 +17,8 @@
     3. Checkout and pay for cart
         1. Submit cart object to server to calculate price for payment methods (Apple Pay / Google Pay)
 4. [Checkout view](https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/3.png)
-    1. User is displayed with unique cart ID
-    2. User can enter email or phone number to receive a digital receipt
-    3. Send SMS functionality (connect to SMS / messaging API)
-    4. Send email functionality (connect to SMTP server)
-    5. Server adds contact info and customer cart to database
+    1. [Display unique cart ID](https://github.com/SCCapstone/EZBag/issues/19)
+    2. [User can enter email or phone number to receive a digital receipt](https://github.com/SCCapstone/EZBag/issues/21)
+    3. [Send SMS functionality [connect to SMS / messaging API]](https://github.com/SCCapstone/EZBag/issues/22)
+    4. [Send email functionality [connect to SMTP server]](https://github.com/SCCapstone/EZBag/issues/23)
+    5. [Add contact info and customer cart to database](https://github.com/SCCapstone/EZBag/issues/25)

@@ -1,9 +1,9 @@
 ### Ranked Requirements: order in which they need to be completed (User Experience Flow Order)
 
 1. [Scanner view](https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/1.png)
-    1. (User can scan product barcode)[https://github.com/SCCapstone/EZBag/issues/18]
-    2. (User can go to checkout cart view)[https://github.com/SCCapstone/EZBag/issues/20]
-    3. (View the subtotal of the cart)[https://github.com/SCCapstone/EZBag/issues/24]
+    1. [User can scan product barcode](https://github.com/SCCapstone/EZBag/issues/18)
+    2. [User can go to checkout cart view](https://github.com/SCCapstone/EZBag/issues/20)
+    3. [View the subtotal of the cart](https://github.com/SCCapstone/EZBag/issues/24)
 2. [Product card view](https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/2.png)
     1. [User can hide card view](https://github.com/SCCapstone/EZBag/issues/26)
     2. [User can increment / decrement product quantity count](https://github.com/SCCapstone/EZBag/issues/27)

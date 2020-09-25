@@ -1,7 +1,10 @@
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-CJShearer/)
 * Implementation of tic-tac-toe using material design components
+* Will also look into [SPA](https://en.wikipedia.org/wiki/Single-page_application)
 
 ### Sep 22, 2020 - Sep 29, 2020
+* Built initial environment for personal research repo
+* Researched webpack and webpack modules to understand how to build dev and build environment.
 * Added requirements for cart checkout view and linked wiki issues
 * Created list of requirements for cart checkout view
 

@@ -13,10 +13,13 @@
 - Completed Design Milestone: finalized Figma designs, wrote descriptions for each app view, created color palette, added payload error checking for API endpoints, created Scanner view, working towards product card popup view on scan, outlined all needed API endpoints and what each expects
 
 ## September 20th - September 27th
-- Finish Personal Research Milestone: Create Digital Ocean server, get SSL certificate, and create Apple Pay sand box with Stripe
+- Create cart.js implementing needed cart functions (getCart(), setCart(), itemExistsInCart(barcode), etc)
+- Integrate cart.js with previous scanner and product card work in Frontend/blakeE to complete product scanner view
+- Finish Personal Research Milestone (part 1): Create Digital Ocean server and get SSL certificate
 
 ## September 27th - October 4th
-- 
+- Finish Personal Research Milestone (part 2): Create Apple Pay sand box with Stripe
+
 
 
 

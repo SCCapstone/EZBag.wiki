@@ -10,3 +10,5 @@
 ## -Discussed final changes for design milestone
 ## -Wrote cart view design page description
 ## -Worked with team to pick final color schemes
+# Sept 21 - Sept 27
+## -Researched Google pay 

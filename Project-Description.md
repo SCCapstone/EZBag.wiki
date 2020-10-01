@@ -24,7 +24,8 @@ EZBag will be a free scan-and-go web application (HTML/CSS/Js/WASM) service targ
 - Display input form for email and/or phone number to send the digital receipt to the customer.
 
 ### Architecture
-- web app and back and will be hosted on a Digital Ocean droplet
+- Hosting
+  - Digital Ocean droplet
 - Backend
   - Database  
     - Firebase realtime database

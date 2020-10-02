@@ -2,6 +2,11 @@
 * Implementation of tic-tac-toe using material design components
 * Will also look into [SPA](https://en.wikipedia.org/wiki/Single-page_application)
 
+### Sep 30, 2020 - Oct 7, 2020
+* Began implementing material design components for research project.
+* Implemented basic javascript tic-tac-toe game for research project.
+* Squashed some bugs in development environment for research project.
+
 ### Sep 22, 2020 - Sep 29, 2020
 * Built initial environment for personal research repo
 * Researched webpack and webpack modules to understand how to build dev and build environment.

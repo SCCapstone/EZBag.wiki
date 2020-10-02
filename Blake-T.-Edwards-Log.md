@@ -18,7 +18,8 @@
 - Finish Personal Research Milestone (part 1): Create Digital Ocean server and get SSL certificate
 
 ## September 27th - October 4th
-- Finish Personal Research Milestone (part 2): Create Apple Pay sand box with Stripe
+- Finish Personal Research Milestone (part 2): Create Apple Pay sand box with Stripe.
+- Host apple pay test application on Digital Ocean server
 
 
 

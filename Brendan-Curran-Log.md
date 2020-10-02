@@ -12,3 +12,6 @@
 ## -Worked with team to pick final color schemes
 # Sept 21 - Sept 27
 ## -Researched Google pay 
+# Sept 28 - Oct 3
+## -Continued Google pay research
+## -Have begun implementing Google pay into research milestone

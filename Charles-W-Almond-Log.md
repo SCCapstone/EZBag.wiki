@@ -1,7 +1,8 @@
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-cwalmond): Increment and Decrement product quantity count
 
 **September 29th - October 6th**
-
+* Finished Incrementing and Decrementing item quantity feature for the Research milestone
+* Added a list item generation in my project for the Research milestone
 
 **September 21st - September 28th**
 * Created issues for features we discussed in Requirement milestone

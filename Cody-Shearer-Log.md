@@ -1,8 +1,9 @@
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-CJShearer/)
-* Implementation of tic-tac-toe using material design components
-* Will also look into [SPA](https://en.wikipedia.org/wiki/Single-page_application)
+* SPA with tic-tac-toe using Vue and [Vue Material Design](https://vuematerial.io/).
 
 ### Sep 30, 2020 - Oct 7, 2020
+* Added in-progress frameworks and technologies (vanilla node.js, vue, and vuex) to research project repo as branches (only master will have the final project).
+* Followed tutorials for [vue js](https://www.youtube.com/watch?v=Wy9q22isx3U) and [vuex](https://www.youtube.com/watch?v=5lVQgZzLMHc).
 * Began implementing material design components for research project.
 * Implemented basic javascript tic-tac-toe game for research project.
 * Squashed some bugs in development environment for research project.

@@ -96,12 +96,25 @@ ___
 
 ___
 
-### 8. New business on-boarding page (business name, address, contact information)
-
+### 8. Customer cart verification page (used by clerk to check customer cart when exiting store)
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/8.png" width="20%">
 
 4.1 [Display unique cart ID](https://github.com/SCCapstone/EZBag/issues/19)<br>
 4.2 [User can enter email or phone number to receive a digital receipt](https://github.com/SCCapstone/EZBag/issues/21)<br>
 
 <br clear="left"/>
+
+___
+
+### 9. New business on-boarding page (business name, address, contact information)
+
+<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/7.png" width="20%">
+
+4.1 [Display unique cart ID](https://github.com/SCCapstone/EZBag/issues/19)<br>
+4.2 [User can enter email or phone number to receive a digital receipt](https://github.com/SCCapstone/EZBag/issues/21)<br>
+
+<br clear="left"/>
+
+___
+
  

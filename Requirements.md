@@ -61,3 +61,11 @@ ___
 5. [Add contact info and customer cart to database](https://github.com/SCCapstone/EZBag/issues/25)
 
 <br clear="left"/>
+
+### Additional functionality
+1. Product search functionality
+2. Live checked out cart dashboard (for business owner and employees)
+3. Business owner / employee login (to access live checkout and/or sales dashboards)
+4. New business on-boarding page (business name, address, contact information)
+
+ 

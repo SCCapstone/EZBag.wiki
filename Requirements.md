@@ -62,9 +62,11 @@ ___
 
 <br clear="left"/>
 
+___
+
 ### Additional functionality
 1. Product search functionality
-2. Live checked out cart dashboard (for business owner and employees)
+2. Live checkout dashboard (for business owner and employees to possibly inspect carts)
 3. Business owner / employee login (to access live checkout and/or sales dashboards)
 4. New business on-boarding page (business name, address, contact information)
 

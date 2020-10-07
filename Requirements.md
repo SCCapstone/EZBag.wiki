@@ -82,6 +82,7 @@ ___
 4.2 [User can enter email or phone number to receive a digital receipt](https://github.com/SCCapstone/EZBag/issues/21)<br>
 
 <br clear="left"/>
+
 ___
 
 ### 7. Live checkout dashboard (for business owner and employees to possibly inspect carts)

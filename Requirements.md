@@ -63,10 +63,44 @@ ___
 
 ___
 
-### 5. Additional functionality
-5.1 Product search functionality<br>
-5.2 Live checkout dashboard (for business owner and employees to possibly inspect carts)<br>
-5.3 Business owner / employee login (to access live checkout and/or sales dashboards)<br>
-5.4 New business on-boarding page (business name, address, contact information)
+### 5. Product search functionality
 
+<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/4.png">
+
+4.1 [Display unique cart ID](https://github.com/SCCapstone/EZBag/issues/19)<br>
+4.2 [User can enter email or phone number to receive a digital receipt](https://github.com/SCCapstone/EZBag/issues/21)<br>
+
+<br clear="left"/>
+
+___
+
+### 6. Live checkout dashboard (for business owner and employees to possibly inspect carts)
+
+<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/4.png">
+
+4.1 [Display unique cart ID](https://github.com/SCCapstone/EZBag/issues/19)<br>
+4.2 [User can enter email or phone number to receive a digital receipt](https://github.com/SCCapstone/EZBag/issues/21)<br>
+
+<br clear="left"/>
+___
+
+### 7. Business owner / employee login (to access live checkout and/or sales dashboards)
+
+<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/4.png">
+
+4.1 [Display unique cart ID](https://github.com/SCCapstone/EZBag/issues/19)<br>
+4.2 [User can enter email or phone number to receive a digital receipt](https://github.com/SCCapstone/EZBag/issues/21)<br>
+
+<br clear="left"/>
+
+___
+
+### 8. New business on-boarding page (business name, address, contact information)
+
+<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/4.png">
+
+4.1 [Display unique cart ID](https://github.com/SCCapstone/EZBag/issues/19)<br>
+4.2 [User can enter email or phone number to receive a digital receipt](https://github.com/SCCapstone/EZBag/issues/21)<br>
+
+<br clear="left"/>
  

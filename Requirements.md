@@ -65,7 +65,7 @@ ___
 
 ### 5. Product search functionality
 
-<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/4.png" width="20%">
+<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/5.png" width="20%">
 
 4.1 [Display unique cart ID](https://github.com/SCCapstone/EZBag/issues/19)<br>
 4.2 [User can enter email or phone number to receive a digital receipt](https://github.com/SCCapstone/EZBag/issues/21)<br>
@@ -76,7 +76,7 @@ ___
 
 ### 6. Business owner / employee login (to access live checkout and/or sales dashboards)
 
-<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/4.png" width="20%">
+<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/6.png" width="20%">
 
 4.1 [Display unique cart ID](https://github.com/SCCapstone/EZBag/issues/19)<br>
 4.2 [User can enter email or phone number to receive a digital receipt](https://github.com/SCCapstone/EZBag/issues/21)<br>
@@ -87,7 +87,7 @@ ___
 
 ### 7. Live checkout dashboard (for business owner and employees to possibly inspect carts)
 
-<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/4.png" width="20%">
+<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/7.png" width="20%">
 
 4.1 [Display unique cart ID](https://github.com/SCCapstone/EZBag/issues/19)<br>
 4.2 [User can enter email or phone number to receive a digital receipt](https://github.com/SCCapstone/EZBag/issues/21)<br>
@@ -98,7 +98,7 @@ ___
 
 ### 8. New business on-boarding page (business name, address, contact information)
 
-<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/4.png" width="20%">
+<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/8.png" width="20%">
 
 4.1 [Display unique cart ID](https://github.com/SCCapstone/EZBag/issues/19)<br>
 4.2 [User can enter email or phone number to receive a digital receipt](https://github.com/SCCapstone/EZBag/issues/21)<br>

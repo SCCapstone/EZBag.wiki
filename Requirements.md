@@ -74,7 +74,7 @@ ___
 
 ___
 
-### 6. Live checkout dashboard (for business owner and employees to possibly inspect carts)
+### 6. Business owner / employee login (to access live checkout and/or sales dashboards)
 
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/4.png" width="20%">
 
@@ -84,7 +84,7 @@ ___
 <br clear="left"/>
 ___
 
-### 7. Business owner / employee login (to access live checkout and/or sales dashboards)
+### 7. Live checkout dashboard (for business owner and employees to possibly inspect carts)
 
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/4.png" width="20%">
 

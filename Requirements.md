@@ -2,7 +2,7 @@
 
 ### 1. Scanner View
 
-<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/1.png">
+<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/1.png" width="20%">
 
 1.1 [User can scan product barcode](https://github.com/SCCapstone/EZBag/issues/18)<br>
 1.2 [User can go to checkout cart view](https://github.com/SCCapstone/EZBag/issues/20)<br>
@@ -13,7 +13,7 @@
 ___
 
 ### 2. Product Card View
-<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/2.png">
+<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/2.png" width="20%">
 
 2.1 [User can hide card view](https://github.com/SCCapstone/EZBag/issues/26) <br>
 2.2 [User can increment / decrement product quantity count](https://github.com/SCCapstone/EZBag/issues/27) <br>
@@ -26,7 +26,7 @@ ___
 
 ### 3. Cart Checkout View
 
-<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/3.png">
+<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/3.png" width="20%">
 
 3.1 [Display list of scanned products](https://github.com/SCCapstone/EZBag/issues/29)
 <blockquote>
@@ -51,7 +51,7 @@ ___
 
 ### 4. Completed Checkout View
 
-<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/4.png">
+<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/4.png" width="20%">
 
 4.1 [Display unique cart ID](https://github.com/SCCapstone/EZBag/issues/19)<br>
 4.2 [User can enter email or phone number to receive a digital receipt](https://github.com/SCCapstone/EZBag/issues/21)<br>
@@ -65,7 +65,7 @@ ___
 
 ### 5. Product search functionality
 
-<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/4.png">
+<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/4.png" width="20%">
 
 4.1 [Display unique cart ID](https://github.com/SCCapstone/EZBag/issues/19)<br>
 4.2 [User can enter email or phone number to receive a digital receipt](https://github.com/SCCapstone/EZBag/issues/21)<br>
@@ -76,7 +76,7 @@ ___
 
 ### 6. Live checkout dashboard (for business owner and employees to possibly inspect carts)
 
-<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/4.png">
+<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/4.png" width="20%">
 
 4.1 [Display unique cart ID](https://github.com/SCCapstone/EZBag/issues/19)<br>
 4.2 [User can enter email or phone number to receive a digital receipt](https://github.com/SCCapstone/EZBag/issues/21)<br>
@@ -86,7 +86,7 @@ ___
 
 ### 7. Business owner / employee login (to access live checkout and/or sales dashboards)
 
-<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/4.png">
+<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/4.png" width="20%">
 
 4.1 [Display unique cart ID](https://github.com/SCCapstone/EZBag/issues/19)<br>
 4.2 [User can enter email or phone number to receive a digital receipt](https://github.com/SCCapstone/EZBag/issues/21)<br>
@@ -97,7 +97,7 @@ ___
 
 ### 8. New business on-boarding page (business name, address, contact information)
 
-<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/4.png">
+<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/4.png" width="20%">
 
 4.1 [Display unique cart ID](https://github.com/SCCapstone/EZBag/issues/19)<br>
 4.2 [User can enter email or phone number to receive a digital receipt](https://github.com/SCCapstone/EZBag/issues/21)<br>

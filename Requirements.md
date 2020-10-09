@@ -122,8 +122,8 @@ ___
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/10.png" width="20%">
 
 10.1 [Employee can view the customer cart number, checkout time, cart total, and number of items on the top banner of the view](https://github.com/SCCapstone/EZBag/issues/51)<br>
-10.2 [Employee can scroll through customer cart items and their quantity below the banner.](https://github.com/SCCapstone/EZBag/issues/52)
-10.3 [Employee can click the "Verify" button to confirm that the customer cart was visually checked before customer left the store. Will bring user back to the live customer checkout view.](https://github.com/SCCapstone/EZBag/issues/53)
+10.2 [Employee can scroll through customer cart items and their quantity below the banner.](https://github.com/SCCapstone/EZBag/issues/52)<br>
+10.3 [Employee can click the "Verify" button to confirm that the customer cart was visually checked before customer left the store. Will bring user back to the live customer checkout view.](https://github.com/SCCapstone/EZBag/issues/53)<br>
 
 <br clear="left"/>
 

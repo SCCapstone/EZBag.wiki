@@ -98,7 +98,7 @@ ___
 ### 8. Business Sales Dashboard View
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/8.png" width="20%">
 
-8.1 Business owners and employees can view the number of customers using EZBag Scan-and-Go over time
+8.1 Business owners and employees can view the number of customers using EZBag Scan-and-Go over time<br>
 8.2 Business owners and employees can view the number of sales per category, sales per sub-category, net profits, and sales over time.
 <br clear="left"/>
 
@@ -107,10 +107,9 @@ ___
 ### 9. Live Customer Checkout View
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/9.png" width="20%">
 
-9.1 Employees can see recent customer checkouts through EZBag along with the date and time 
-9.2 Green indicates the customer cart was verified (bag checked by clerk upon exiting store)
-9.3 Red indicates the customer cart was not yet verified 
-<br>
+9.1 Employees can see recent customer checkouts through EZBag along with the date and time <br>
+9.2 Green indicates the customer cart was verified (bag checked by clerk upon exiting store)<br>
+9.3 Red indicates the customer cart was not yet verified <br>
 
 <br clear="left"/>
 
@@ -119,7 +118,9 @@ ___
 ### 10. Cart Verification View
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/10.png" width="20%">
 
-10.1 <br>
+10.1 Clerk can view the customer cart number, checkout time, cart total, and number of items on the top banner of the view<br>
+10.2 Clerk can scroll through customer cart items and their quantity below the banner.
+
 
 <br clear="left"/>
 

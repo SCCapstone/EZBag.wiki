@@ -18,7 +18,7 @@ ___
 2.1 [User can hide card view](https://github.com/SCCapstone/EZBag/issues/26) <br>
 2.2 [User can increment / decrement product quantity count](https://github.com/SCCapstone/EZBag/issues/27) <br>
 2.3 [Can confirm product addition to cart](https://github.com/SCCapstone/EZBag/issues/28) <br>
-<blockquote>    2.3.1 Store added product in browser local storage / cookies (to be determined)</blockquote>
+2.3.1 Store added product in browser local storage / cookies
 
 <br clear="left"/>
 

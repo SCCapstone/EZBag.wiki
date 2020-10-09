@@ -101,7 +101,7 @@ ___
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/8.png" width="20%">
 
 8.1 Business owners and employees can view the number of customers using EZBag Scan-and-Go over time<br>
-8.2 Business owners and employees can view the number of sales per category, sales per sub-category, net profits, and sales over time.
+8.2 Business owners and employees can view the number of sales per category, sales per sub-category, net profits, and sales over time.(https://github.com/SCCapstone/EZBag/issues/46)
 <br clear="left"/>
 
 ___
@@ -112,7 +112,7 @@ ___
 9.1 Employees can see recent customer checkouts through EZBag along with the date and time <br>
 9.2 Green indicates the customer cart was verified (bag checked by clerk upon exiting store)<br>
 9.3 Red indicates the customer cart was not yet verified <br>
-9.4 Employee can tap each cart list item to view the respective cart's verification view <br>
+9.4 Employee can tap each cart list item to view the respective cart's verification view (https://github.com/SCCapstone/EZBag/issues/45)<br>
 
 <br clear="left"/>
 

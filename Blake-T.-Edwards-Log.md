@@ -24,7 +24,9 @@
 ## October 4th - October 11th
 - Upload personal Research Milestone work to website
 - Upload server side payment verification code 
-- Modify firewall to allow communication 
+- Modify firewall to allow communication
+- Create new design mockups on Figma for new requirements
+- Update Requirements wiki page and create issues for each respective feature
 
 ## October 11th - October 18th
 - 

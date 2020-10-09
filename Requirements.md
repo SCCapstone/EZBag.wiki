@@ -110,8 +110,7 @@ ___
 ### 9. New business on-boarding page (business name, address, contact information)
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/4.png" width="20%">
 
-4.1 [Display unique cart ID](https://github.com/SCCapstone/EZBag/issues/19)<br>
-4.2 [User can enter email or phone number to receive a digital receipt](https://github.com/SCCapstone/EZBag/issues/21)<br>
+9.1 [Businesses looking to implement EZBag can provide their information](https://github.com/SCCapstone/EZBag/issues/19)<br>
 
 <br clear="left"/>
 

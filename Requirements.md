@@ -119,9 +119,9 @@ ___
 ### 10. Cart Verification View
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/10.png" width="20%">
 
-10.1 Clerk can view the customer cart number, checkout time, cart total, and number of items on the top banner of the view<br>
-10.2 Clerk can scroll through customer cart items and their quantity below the banner.
-
+10.1 Employee can view the customer cart number, checkout time, cart total, and number of items on the top banner of the view<br>
+10.2 Employee can scroll through customer cart items and their quantity below the banner.
+10.3 Employee can click the "Verify" button to confirm that the customer cart was visually checked before customer left the store. Will bring user back to the live customer checkout view.
 
 <br clear="left"/>
 

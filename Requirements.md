@@ -109,7 +109,7 @@ ___
 ### 9. Live Customer Checkout View
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/9.png" width="20%">
 
-[9.1 Employees can see recent customer checkouts through EZBag along with the date and time](https://github.com/SCCapstone/EZBag/issues/45) <br>
+9.1 [Employees can see recent customer checkouts through EZBag along with the date and time](https://github.com/SCCapstone/EZBag/issues/45) <br>
 9.2 [Green indicates the customer cart was verified (bag checked by clerk upon exiting store)](https://github.com/SCCapstone/EZBag/issues/55)<br>
 9.3 [Red indicates the customer cart was not yet verified](https://github.com/SCCapstone/EZBag/issues/56) <br>
 9.4 [Employee can tap each cart list item to view the respective cart's verification view](https://github.com/SCCapstone/EZBag/issues/57)<br>

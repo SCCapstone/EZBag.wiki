@@ -1,5 +1,5 @@
 # Log
-
+# [Personal Repo](https://github.com/SCCapstone/m3-brendan-curran)
 # Aug 30 - Sept 6
 ## -Developed user stories based off of personas and app features developed by team
 ## -Researched Apple Pay implementation

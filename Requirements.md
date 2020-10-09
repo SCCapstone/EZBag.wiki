@@ -119,7 +119,7 @@ ___
 ### 10. Cart Verification View
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/10.png" width="20%">
 
-12.1 <br>
+10.1 <br>
 
 <br clear="left"/>
 

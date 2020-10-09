@@ -67,9 +67,9 @@ ___
 
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/5.png" width="20%">
 
-5.1 [User can search for a product using the search bar](https://github.com/SCCapstone/EZBag/issues/19)<br>
-5.2 [Display items that correlate to the user’s search](https://github.com/SCCapstone/EZBag/issues/21)<br>
-5.3 [User can select item in search and add it to your cart](https://github.com/SCCapstone/EZBag/issues/21)<br>
+5.1 [User can search for a product using the search bar](https://github.com/SCCapstone/EZBag/issues/37)<br>
+5.2 [Display items that correlate to the user’s search](https://github.com/SCCapstone/EZBag/issues/41)<br>
+5.3 [User can select item in search and add it to your cart](https://github.com/SCCapstone/EZBag/issues/42)<br>
 
 <br clear="left"/>
 
@@ -79,7 +79,7 @@ ___
 
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/6.png" width="20%">
 
-6.1 [Business owners and employees can login in to see live checkout and sales dashboard](https://github.com/SCCapstone/EZBag/issues/19)<br>
+6.1 [Business owners and employees can login in to see live checkout and sales dashboard](https://github.com/SCCapstone/EZBag/issues/44)<br>
 
 
 <br clear="left"/>
@@ -90,7 +90,7 @@ ___
 
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/7.png" width="20%">
 
-7.1 Once logged in, the employee / business owner can go click the “Sales Dashboard” or “Cart Verification” buttons to go to the respective view
+7.1 Once logged in, the employee / business owner can go click the “Sales Dashboard” or “Cart Verification” buttons to go to the respective view(https://github.com/SCCapstone/EZBag/issues/47)<br>
 <br clear="left"/>
 
 ___

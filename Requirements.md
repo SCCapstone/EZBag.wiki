@@ -121,9 +121,9 @@ ___
 ### 10. Cart Verification View
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/10.png" width="20%">
 
-10.1 Employee can view the customer cart number, checkout time, cart total, and number of items on the top banner of the view<br>
-10.2 Employee can scroll through customer cart items and their quantity below the banner.
-10.3 Employee can click the "Verify" button to confirm that the customer cart was visually checked before customer left the store. Will bring user back to the live customer checkout view.
+10.1 [Employee can view the customer cart number, checkout time, cart total, and number of items on the top banner of the view](https://github.com/SCCapstone/EZBag/issues/51)<br>
+10.2 [Employee can scroll through customer cart items and their quantity below the banner.](https://github.com/SCCapstone/EZBag/issues/52)
+10.3 [Employee can click the "Verify" button to confirm that the customer cart was visually checked before customer left the store. Will bring user back to the live customer checkout view.](https://github.com/SCCapstone/EZBag/issues/53)
 
 <br clear="left"/>
 
@@ -132,8 +132,8 @@ ___
 ### 11. New Business Onboarding View
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/11.png" width="20%">
 
-11.1 Business owner / representative of the business can enter name, address, email, and contact phone number to apply for EZBag at their store<br>
-11.2 Can press "Submit" button to complete onboarding application<br>
+11.1 [Business owner / representative of the business can enter name, address, email, and contact phone number to apply for EZBag at their store](https://github.com/SCCapstone/EZBag/issues/49)<br>
+11.2 [Can press "Submit" button to complete onboarding application](https://github.com/SCCapstone/EZBag/issues/50)<br>
 
 <br clear="left"/>
 
@@ -143,8 +143,7 @@ ___
 ### 12. New Business Onboarding Confirmation View
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/12.png" width="20%">
 
-12.1 Business owner / representative of the business thanked for applying to EZBag and informed that we will contact them (We need to verify each business as real, confirm their store is a good fit, and then input all of their inventory to our system before they may begin using the app)<br>
-
+12.1 [Business owner / representative of the business thanked for applying to EZBag and informed that we will contact them (We need to verify each business as real, confirm their store is a good fit, and then input all of their inventory to our system before they may begin using the app)](https://github.com/SCCapstone/EZBag/issues/49)<br>
 <br clear="left"/>
 
 ___

@@ -90,7 +90,7 @@ ___
 
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/7.png" width="20%">
 
-7.1 Once logged in, the employee / business owner can go click the “Sales Dashboard” or “Cart Verification” buttons to go to the respective view(https://github.com/SCCapstone/EZBag/issues/47)<br>
+7.1 [Once logged in, the employee / business owner can go click the “Sales Dashboard” or “Cart Verification” buttons to go to the respective view](https://github.com/SCCapstone/EZBag/issues/47)<br>
 <br clear="left"/>
 
 ___

@@ -22,7 +22,14 @@
 - Host apple pay test application on Digital Ocean server
 
 ## October 4th - October 11th
+- Upload personal Research Milestone work to website
+- Upload server side payment verification code 
+- Modify firewall to allow communication 
+
+## October 11th - October 18th
 - 
 
+## October 18th - October 25th
+- 
 
 

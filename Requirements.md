@@ -108,7 +108,7 @@ ___
 ___
 
 ### 9. New business on-boarding page (business name, address, contact information)
-
+<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/4.png" width="20%">
 
 4.1 [Display unique cart ID](https://github.com/SCCapstone/EZBag/issues/19)<br>
 4.2 [User can enter email or phone number to receive a digital receipt](https://github.com/SCCapstone/EZBag/issues/21)<br>
@@ -118,7 +118,7 @@ ___
 ___
 
 ### 10. Business sales dashboard
-
+<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/4.png" width="20%">
 
 10.1 [Business owners and employees can view sales made through EZBag](https://github.com/SCCapstone/EZBag/issues/19)<br>
 

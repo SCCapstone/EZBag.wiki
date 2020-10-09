@@ -86,7 +86,7 @@ ___
 
 ___
 
-### 7. Live checkout dashboard (for business owner and employees to possibly inspect carts)
+### 7. Business Logged In View
 
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/7.png" width="20%">
 
@@ -97,7 +97,7 @@ ___
 
 ___
 
-### 8. Customer cart verification page (used by clerk to check customer cart when exiting store)
+### 8. Business Sales Dashboard View
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/8.png" width="20%">
 
 8.1 [Clerk can view scanned cart contents](https://github.com/SCCapstone/EZBag/issues/19)<br>
@@ -107,7 +107,7 @@ ___
 
 ___
 
-### 9. New business on-boarding page (business name, address, contact information)
+### 9. Customer Cart Verification View
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/9.png" width="20%">
 
 9.1 [Businesses looking to implement EZBag can provide their information](https://github.com/SCCapstone/EZBag/issues/19)<br>
@@ -116,7 +116,7 @@ ___
 
 ___
 
-### 10. Business sales dashboard
+### 10. New Business Onboarding View
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/10.png" width="20%">
 
 10.1 [Business owners and employees can view sales made through EZBag](https://github.com/SCCapstone/EZBag/issues/19)<br>
@@ -126,7 +126,7 @@ ___
 ___
 
 
-### 11. Business sales dashboard
+### 11. New Business Onboarding Confirmation View
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/11.png" width="20%">
 
 10.1 [Business owners and employees can view sales made through EZBag](https://github.com/SCCapstone/EZBag/issues/19)<br>

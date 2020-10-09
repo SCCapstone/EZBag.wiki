@@ -129,7 +129,8 @@ ___
 ### 11. New Business Onboarding View
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/11.png" width="20%">
 
-11.1 [Business owners and employees can view sales made through EZBag](https://github.com/SCCapstone/EZBag/issues/19)<br>
+11.1 Business owner / representative of the business can enter name, address, email, and contact phone number to apply for EZBag at their store<br>
+11.2 Can press "Submit" button to complete onboarding application<br>
 
 <br clear="left"/>
 
@@ -139,7 +140,7 @@ ___
 ### 12. New Business Onboarding Confirmation View
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/12.png" width="20%">
 
-12.1 [Business owners and employees can view sales made through EZBag](https://github.com/SCCapstone/EZBag/issues/19)<br>
+12.1 Business owner / representative of the business thanked for applying to EZBag and informed that we will contact them (We need to verify each business as real, confirm their store is a good fit, and then input all of their inventory to our system before they may begin using the app)<br>
 
 <br clear="left"/>
 

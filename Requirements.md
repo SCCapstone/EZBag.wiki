@@ -119,7 +119,7 @@ ___
 ### 10. Business sales dashboard
 
 
-4.1 [Business owners and employees can view sales made through EZBag](https://github.com/SCCapstone/EZBag/issues/19)<br>
+10.1 [Business owners and employees can view sales made through EZBag](https://github.com/SCCapstone/EZBag/issues/19)<br>
 
 <br clear="left"/>
 

@@ -116,8 +116,17 @@ ___
 
 ___
 
-### 10. New Business Onboarding View
+### 10. Cart Verification View
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/10.png" width="20%">
+
+12.1 <br>
+
+<br clear="left"/>
+
+___
+
+### 11. New Business Onboarding View
+<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/11.png" width="20%">
 
 10.1 [Business owners and employees can view sales made through EZBag](https://github.com/SCCapstone/EZBag/issues/19)<br>
 
@@ -126,8 +135,8 @@ ___
 ___
 
 
-### 11. New Business Onboarding Confirmation View
-<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/11.png" width="20%">
+### 12. New Business Onboarding Confirmation View
+<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/12.png" width="20%">
 
 10.1 [Business owners and employees can view sales made through EZBag](https://github.com/SCCapstone/EZBag/issues/19)<br>
 

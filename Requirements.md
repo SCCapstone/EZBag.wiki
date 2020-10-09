@@ -100,8 +100,8 @@ ___
 ### 8. Business Sales Dashboard View
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/8.png" width="20%">
 
-8.1 Business owners and employees can view the number of customers using EZBag Scan-and-Go over time<br>
-8.2 Business owners and employees can view the number of sales per category, sales per sub-category, net profits, and sales over time.(https://github.com/SCCapstone/EZBag/issues/46)
+[8.1 Business owners and employees can view the number of customers using EZBag Scan-and-Go over time<br>
+8.2 Business owners and employees can view the number of sales per category, sales per sub-category, net profits, and sales over time.](https://github.com/SCCapstone/EZBag/issues/46)
 <br clear="left"/>
 
 ___

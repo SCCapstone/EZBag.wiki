@@ -67,8 +67,9 @@ ___
 
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/5.png" width="20%">
 
-4.1 [Display unique cart ID](https://github.com/SCCapstone/EZBag/issues/19)<br>
-4.2 [User can enter email or phone number to receive a digital receipt](https://github.com/SCCapstone/EZBag/issues/21)<br>
+5.1 [User can search for a product using the search bar](https://github.com/SCCapstone/EZBag/issues/19)<br>
+5.2 [Display items that correlate to the user’s search](https://github.com/SCCapstone/EZBag/issues/21)<br>
+5.3 [User can select item in search and add it to your cart](https://github.com/SCCapstone/EZBag/issues/21)<br>
 
 <br clear="left"/>
 
@@ -78,8 +79,8 @@ ___
 
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/6.png" width="20%">
 
-4.1 [Display unique cart ID](https://github.com/SCCapstone/EZBag/issues/19)<br>
-4.2 [User can enter email or phone number to receive a digital receipt](https://github.com/SCCapstone/EZBag/issues/21)<br>
+6.1 [Business owners and employees can login in to see live checkout and sales dashboard](https://github.com/SCCapstone/EZBag/issues/19)<br>
+
 
 <br clear="left"/>
 
@@ -89,8 +90,8 @@ ___
 
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/7.png" width="20%">
 
-4.1 [Display unique cart ID](https://github.com/SCCapstone/EZBag/issues/19)<br>
-4.2 [User can enter email or phone number to receive a digital receipt](https://github.com/SCCapstone/EZBag/issues/21)<br>
+7.1 [Employees can see recent checkouts along with the date and time](https://github.com/SCCapstone/EZBag/issues/19)<br>
+7.2 [Show if the cart is verified or not](https://github.com/SCCapstone/EZBag/issues/21)<br>
 
 <br clear="left"/>
 
@@ -99,8 +100,7 @@ ___
 ### 8. Customer cart verification page (used by clerk to check customer cart when exiting store)
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/8.png" width="20%">
 
-4.1 [Display unique cart ID](https://github.com/SCCapstone/EZBag/issues/19)<br>
-4.2 [User can enter email or phone number to receive a digital receipt](https://github.com/SCCapstone/EZBag/issues/21)<br>
+8.1 [Clerk can see scanned cart contents and verify physical cart contents as they exit the business](https://github.com/SCCapstone/EZBag/issues/19)<br>
 
 <br clear="left"/>
 

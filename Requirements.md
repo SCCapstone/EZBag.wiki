@@ -98,14 +98,13 @@ ___
 ### 8. Business Sales Dashboard View
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/8.png" width="20%">
 
-8.1 [Clerk can view scanned cart contents](https://github.com/SCCapstone/EZBag/issues/19)<br>
-8.2 [Clerk can verify physical cart contents as they exit the business](https://github.com/SCCapstone/EZBag/issues/19)<br>
-
+8.1 Business owners and employees can view the number of customers using EZBag Scan-and-Go over time
+8.2 Business owners and employees can view the number of sales per category, sales per sub-category, net profits, and sales over time.
 <br clear="left"/>
 
 ___
 
-### 9. Customer Cart Verification View
+### 9. Live Customer Checkout View
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/9.png" width="20%">
 
 9.1 [Businesses looking to implement EZBag can provide their information](https://github.com/SCCapstone/EZBag/issues/19)<br>

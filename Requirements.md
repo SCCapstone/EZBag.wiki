@@ -100,7 +100,8 @@ ___
 ### 8. Customer cart verification page (used by clerk to check customer cart when exiting store)
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/8.png" width="20%">
 
-8.1 [Clerk can see scanned cart contents and verify physical cart contents as they exit the business](https://github.com/SCCapstone/EZBag/issues/19)<br>
+8.1 [Clerk can view scanned cart contents](https://github.com/SCCapstone/EZBag/issues/19)<br>
+8.2 [Clerk can verify physical cart contents as they exit the business](https://github.com/SCCapstone/EZBag/issues/19)<br>
 
 <br clear="left"/>
 

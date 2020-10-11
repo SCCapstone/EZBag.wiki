@@ -33,3 +33,13 @@
     * Created Jersey Maven backend
     * Created MongoDB
 * Investigated Twilio API (for sending SMS to users)
+
+## October 6th - October 12th
+* Helped created more features with group
+* Worked on independent research project
+    * Added full support for Twilio SMS API
+    * Added full support for email API (JavaX)
+    * Created front end application
+    * Finalized backend application
+
+

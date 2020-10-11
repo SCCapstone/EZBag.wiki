@@ -1,5 +1,7 @@
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-CJShearer/)
 * SPA with tic-tac-toe using Vue and [Vue Material Design](https://vuematerial.io/).
+### Oct 8, 2020 - Oct 15, 2020
+- Built and submitted final research project.
 
 ### Sep 30, 2020 - Oct 7, 2020
 * Reformatted requirements wiki and and embedded images of views. 

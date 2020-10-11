@@ -2,7 +2,7 @@
 
 **October 7th - October 14th**
 * Finalized my personal research project
-* Worked with the team to add more app features for the Requirements milestone
+* Worked with the team to add more app features and created issues for each of them
 
 **September 29th - October 6th**
 * Finished Incrementing and Decrementing item quantity feature for the Research milestone

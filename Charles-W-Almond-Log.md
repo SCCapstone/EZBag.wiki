@@ -1,5 +1,9 @@
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-cwalmond)
 
+**October 7th - October 14th**
+* Finalized my personal research project
+* Worked with the team to add more app features for the Requirements milestone
+
 **September 29th - October 6th**
 * Finished Incrementing and Decrementing item quantity feature for the Research milestone
 * Added a list item generation in my project for the Research milestone

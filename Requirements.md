@@ -88,7 +88,7 @@ ___
 
 ___
 
-### 7. Business Logged In View
+### 7. Business Home View
 
 <img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/7.png" width="20%">
 

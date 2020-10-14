@@ -3,36 +3,84 @@ We will create two separate SPAs. The customer-facing portion of our project, wh
 
 ### Implemented URLs
 * API URLs:
-  * /cart (Cart Route)
-  * /info (Customer info route)
-  * /event (Event Route)
-  * /PingRoute
-  * /product (Product route)
-  * /lookup (Product query route)
-  * /login (Business login)
+   * /cart (Cart Route)
+   * /info (Customer info route)
+   * /event (Event Route)
+   * /ping
+   * /product (Product route)
+   * /lookup (Product query route)
+   * /login (Business login)
+   * /search (Search route)
+   * /businessCarts (Gets recent carts from customers)
+   * /cartVerify (Business cart verification route)
 * View URLs:
-  * Customer SPA
-    * /customer.html
-      * Front end for mobile web app, main view used to navigate to other views
-    * /scanner
-      * Product scanner view, allows users to scan products and add to cart
-    * /checkout
-      * Checkout view, allows users to checkout cart and make payments
-    * /completedCheckout
-      * Completed checkout view, shows user a receipt and gives options to have receipt sent to user
-    * /search
-      * Product search page for finding products by name in the store and adding them to the cart
-  * Business SPA
-    * /business.html
-      * Front end for mobile web app, main view used to navigate to other views. Starting view is log in
-    * /dashboard
-      * Main view for business, allows user to navigate to insight view and cart verification view
-    * /verification
-      * Cart verification view used by business employees to verify the contents of a customer cart, after payment, before exiting the store
-    * /sales
-      * Dashboard for viewing insights into how many customers are using the EZBag app and sales information
+   * Customer SPA
+      * /customer.html
+         * Front end for mobile web app, main view used to navigate to other views
+      * /scanner
+         * Product scanner view, allows users to scan products and add to cart
+      * /checkout
+         * Checkout view, allows users to checkout cart and make payments
+      * /completedCheckout
+         * Completed checkout view, shows user a receipt and gives options to have receipt sent to user
+      * /search
+         * Product search page for finding products by name in the store and adding them to the cart
+   * Business SPA
+      * /business.html
+         * Front end for mobile web app, main view used to navigate to other views. Starting view is log in
+      * /dashboard
+         * Main view for business, allows user to navigate to insight view and cart verification view
+      * /verification
+         * Cart verification view used by business employees to verify the contents of a customer cart, after payment, before exiting the store
+      * /sales
+         * Dashboard for viewing insights into how many customers are using the EZBag app and sales information
+
+
 ### REST API Documentation
 
+* Cart route: POST
+   * Url: /cart
+   * Input {“barcodes”:[“11111111”, “1111111111111”], barcodeType: [“ean8”, “ean13”], “quantities”: [1, 2], “session”: ”abc”, “businessID”:”1”}
+   * Output {“total”:”9.99”,”subtotal”:”8.90”, “tax”: “1.09”}
+   * Takes barcodes and quantities as input and returns total and subtotal
+* Customer Info Route: POST
+   * Url: /info
+   * Input {“email”:”abc@def.com”,”phone”:”5557891234”, “businessID”:”1”}
+   * Output {“message”:”success”} or {“message”:”failure”}
+* Event Route: POST
+   * Url: /event
+   * Input {“session”:”15386831681”,“type”:”customerScannedItem”,”barcode”:”abc”, “businessID”:”1”}
+{“session”:”15386831681”,“type”:”customerAddedItemToCart”,”barcode”:”abc”, “businessID”:”1”} {“session”:”15386831681”,“type”:”customerRemovedItemToCart”,”barcode”:”abc”, “businessID”:”1”}
+   * Output {“message”:”success”} or {“message”:”failure”}
+   * Ping Route: GET
+   * Url: /ping
+   * Input “"
+   * Output “pong”
+   * Product route: POST
+   * Url: /product
+   * Input {“barcode”:”abc”,”name”:”chip”,”price”:”5.99”,”description”:”good ole chips”, “businessID”:”1”}
+   * Output {“message”:”success”} or {“message”:”failure”}
+   * Product query route: POST
+   * Url: /lookup
+   * Input {“barcode”: “1111111111111”, “barcodeType”: “ean13”, “businessID”:”1”}
+   * Output {“barcode”:”abc”,”name”:”chip”,”price”:”5.99”,”description”:”good ole chips”, “businessID”:”1”}
+   * Product Search: POST
+   * Url: /search
+   * Input {“query”:”jeff}
+   * Output {{{“barcode”:”abc”,”name”:”jeff’s chip”,”price”:”5.99”,”description”:”good ole chips”,“businessID”:”1”}},{{“barcode”:”abd”,”name”:”jeffs cookies”,”price”:”5.99”,”description”:”good ole cookies”, “businessID”:”1”}}}
+   * Business Login: POST
+   * Url: /login
+   * Input: {“username”: “employee1”, “password”: “mystrongpassword”}
+   * Output: {“message”: “success”, “token”: “ads2ghaFK9TDasADFbjk”} {“message”:”failure”}
+   * Business Get Cart List for Verification: POST
+   * Url: /businessCarts
+   * Input: {“token”: “ads2ghaFK9TDasADFbjk”}
+   * Output {“”}
+   * Business Cart Verification: POST
+   * Url: /cartVerify
+   * Input: {“token”: , “ads2ghaFK9TDasADFbjk”: }
+   * Output: {“cartNumbers”: [35, 34, 33, 32], “cartTime”: [1602699192112, 1602699192111, 1602699192109, 1602699192105]}
+   * ## Open Endpoints
 
 
 ### Current User related

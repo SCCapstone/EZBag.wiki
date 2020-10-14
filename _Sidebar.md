@@ -20,5 +20,5 @@
     * Ethical, Legal, and Security Considerations Milestone
         * [Ethical Issues](https://github.com/SCCapstone/EZBag/wiki/Ethical-Issues)
         * [Legal Issues](https://github.com/SCCapstone/EZBag/wiki/Legal-Issues)
-        * [Security Considerations]()
+        * [Security Considerations](https://github.com/SCCapstone/EZBag/wiki/Security-Considerations)
 

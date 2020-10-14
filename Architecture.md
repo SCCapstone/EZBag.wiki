@@ -52,35 +52,34 @@ We will create two separate SPAs. The customer-facing portion of our project, wh
    * Input {“session”:”15386831681”,“type”:”customerScannedItem”,”barcode”:”abc”, “businessID”:”1”}
 {“session”:”15386831681”,“type”:”customerAddedItemToCart”,”barcode”:”abc”, “businessID”:”1”} {“session”:”15386831681”,“type”:”customerRemovedItemToCart”,”barcode”:”abc”, “businessID”:”1”}
    * Output {“message”:”success”} or {“message”:”failure”}
-   * Ping Route: GET
+* Ping Route: GET
    * Url: /ping
    * Input “"
    * Output “pong”
-   * Product route: POST
+* Product route: POST
    * Url: /product
    * Input {“barcode”:”abc”,”name”:”chip”,”price”:”5.99”,”description”:”good ole chips”, “businessID”:”1”}
    * Output {“message”:”success”} or {“message”:”failure”}
-   * Product query route: POST
+* Product query route: POST
    * Url: /lookup
    * Input {“barcode”: “1111111111111”, “barcodeType”: “ean13”, “businessID”:”1”}
    * Output {“barcode”:”abc”,”name”:”chip”,”price”:”5.99”,”description”:”good ole chips”, “businessID”:”1”}
-   * Product Search: POST
+* Product Search: POST
    * Url: /search
    * Input {“query”:”jeff}
    * Output {{{“barcode”:”abc”,”name”:”jeff’s chip”,”price”:”5.99”,”description”:”good ole chips”,“businessID”:”1”}},{{“barcode”:”abd”,”name”:”jeffs cookies”,”price”:”5.99”,”description”:”good ole cookies”, “businessID”:”1”}}}
-   * Business Login: POST
+* Business Login: POST
    * Url: /login
    * Input: {“username”: “employee1”, “password”: “mystrongpassword”}
    * Output: {“message”: “success”, “token”: “ads2ghaFK9TDasADFbjk”} {“message”:”failure”}
-   * Business Get Cart List for Verification: POST
+* Business Get Cart List for Verification: POST
    * Url: /businessCarts
    * Input: {“token”: “ads2ghaFK9TDasADFbjk”}
    * Output {“”}
-   * Business Cart Verification: POST
+* Business Cart Verification: POST
    * Url: /cartVerify
    * Input: {“token”: , “ads2ghaFK9TDasADFbjk”: }
    * Output: {“cartNumbers”: [35, 34, 33, 32], “cartTime”: [1602699192112, 1602699192111, 1602699192109, 1602699192105]}
-   * ## Open Endpoints
 
 
 ### Current User related

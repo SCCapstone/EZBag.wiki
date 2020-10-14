@@ -32,29 +32,7 @@ We will create two separate SPAs. The customer-facing portion of our project, wh
     * /sales
       * Dashboard for viewing insights into how many customers are using the EZBag app and sales information
 ### REST API Documentation
-* What is endpoint
-* What are its parameters
-* What does it return
-* Methods, parameters, english description
-* Cart route
-   * Url: /cart
-   * Input {“barcodes”:{{“barcode”:”abc”,”quantity”:”1”}}}
-   * Output {“total”:”9.99”,”subtotal”:”8.90”}
-   * Takes barcodes and quantities as input and returns total and subtotal
-* /cart (Cart Route)
-* /info (Customer info route)
-   * Url: /info
-   * Input {“email”:”abc@def.com”,”phone”:”5557891234”}
-* /event (Event Route)
-* /PingRoute
-* /product (Product route)
-* /lookup (Product query route)
-## Open Endpoints
-Open endpoints require no Authentication.
-* [Login](login.md) : `POST /api/login/`
-## Endpoints that require Authentication
-Closed endpoints require a valid Token to be included in the header of the
-request. A Token can be acquired from the Login view above.
+
 
 
 ### Current User related

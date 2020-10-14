@@ -18,5 +18,6 @@
     * [Requirements](https://github.com/SCCapstone/EZBag/wiki/Requirements)
     * [Architecture](https://github.com/SCCapstone/EZBag/wiki/Architecture)
     * Ethical, Legal, and Security Considerations Milestone
+        * [](https://github.com/SCCapstone/EZBag/wiki/Ethical\ Issues)
 
 

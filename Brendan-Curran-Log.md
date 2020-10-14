@@ -18,3 +18,7 @@
 # Oct 5 - Oct 11
 ## -Worked on google pay research project
 ## -Finished requirements milestone with team
+# Oct 12 - Oct 18
+## -Wrote database schema for architecture milestone
+## -Worked with team to complete architecture milestone
+## -Created Ethical, Legal, and Security Considerations Milestone wikis

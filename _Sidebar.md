@@ -16,6 +16,6 @@
     * [User Stories](https://github.com/SCCapstone/EZBag/wiki/User-Stories)
     * [Design](https://github.com/SCCapstone/EZBag/wiki/Design)
     * [Requirements](https://github.com/SCCapstone/EZBag/wiki/Requirements)
-
+    * [Architecture](https://github.com/SCCapstone/EZBag/wiki/Architecture)
 
 

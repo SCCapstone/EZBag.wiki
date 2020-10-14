@@ -82,24 +82,6 @@ We will create two separate SPAs. The customer-facing portion of our project, wh
    * Output: {“cartNumbers”: [35, 34, 33, 32], “cartTime”: [1602699192112, 1602699192111, 1602699192109, 1602699192105]}
 
 
-### Current User related
-Each endpoint manipulates or displays information related to the User whose
-Token is provided with the request:
-* [Show info](user/get.md) : `GET /api/user/`
-* [Update info](user/put.md) : `PUT /api/user/`
-
-
-### Account related
-Endpoints for viewing and manipulating the Accounts that the Authenticated User
-has permissions to access.
-* [Show Accessible Accounts](accounts/get.md) : `GET /api/accounts/`
-* [Create Account](accounts/post.md) : `POST /api/accounts/`
-* [Show An Account](accounts/pk/get.md) : `GET /api/accounts/:pk/`
-* [Update An Account](accounts/pk/put.md) : `PUT /api/accounts/:pk/`
-* [Delete An Account](accounts/pk/delete.md) : `DELETE /api/accounts/:pk/`
-
-
-
 
 ### Web App Views
 

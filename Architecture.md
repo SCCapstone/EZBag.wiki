@@ -3,7 +3,7 @@ We will create two separate SPAs. The customer-facing portion of our project, wh
 
 ---
 
-### Implemented URLs
+### [Implemented URLs](https://github.com/SCCapstone/EZBag/wiki/Implemented-URLs)
 
 ---
 

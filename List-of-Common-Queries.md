@@ -38,4 +38,7 @@ db.info.deleteOne([
 { _id: “9d8f57s56776d7”, email: “hsjacobs@example.com”, phone: 8513271443, time: 028492839 }
 ]);
 ```
+
+TODO: add find by field (ex: find by barcode)
+TODO: find similar based on field (ex: get list of products whose names contain a searched for string)
 Create and Update will need to join tables.

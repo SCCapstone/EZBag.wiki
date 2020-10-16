@@ -17,7 +17,6 @@
     * [Design](https://github.com/SCCapstone/EZBag/wiki/Design)
     * [Requirements](https://github.com/SCCapstone/EZBag/wiki/Requirements)
     * [Architecture](https://github.com/SCCapstone/EZBag/wiki/Architecture)
-        * [REST API](https://github.com/SCCapstone/EZBag/wiki/REST-API-Documentation)
     * Ethical, Legal, and Security Considerations 
         * [Ethical Issues](https://github.com/SCCapstone/EZBag/wiki/Ethical-Issues)
         * [Legal Issues](https://github.com/SCCapstone/EZBag/wiki/Legal-Issues)

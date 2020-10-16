@@ -7,7 +7,7 @@ db.product.insertMany([
 ]);
 ```
 ```
-	db.product.insertOne(
+db.product.insertOne(
 { _id: "3jh5k24546k6n3", barcode: “2947849385445”, barcodeType: “ean13”, name: “oreos”, price: 3.99, description: “cookies”, businessID: 2, time: 478373846384 }
 );
 ```

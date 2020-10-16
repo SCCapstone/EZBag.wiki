@@ -17,6 +17,12 @@ We will create two separate SPAs. The customer-facing portion of our project, wh
 
 ---
 
+### Database Schema
+
+---
+
+### List of Common Queries
+
 
 
 

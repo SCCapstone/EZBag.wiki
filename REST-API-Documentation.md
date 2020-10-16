@@ -20,6 +20,9 @@
 }
 ```
    * Takes barcodes and quantities as input and returns total and subtotal
+
+---
+
 * Customer Info Route: POST
    * Url: /info
    * Input 
@@ -41,6 +44,9 @@
 “message”:”failure”
 }
 ```
+
+---
+
 #### Event Route: POST
    * Url: /event
    * Input 
@@ -79,10 +85,16 @@
 “Message”: ”failure”
 }
 ```
+
+---
+
 #### Ping Route: GET
    * Url: /ping
    * Input “"
    * Output “pong”
+
+---
+
 #### Product route: POST
    * Url: /product
    * Input 
@@ -106,6 +118,9 @@
 “Message”: ”failure”
 }
 ```
+
+---
+
 #### Product query route: POST
    * Url: /lookup
    * Input 

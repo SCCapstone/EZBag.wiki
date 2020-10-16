@@ -37,6 +37,13 @@ We will create two separate SPAs. The customer-facing portion of our project, wh
 
 
 ### REST API Documentation
+* Methods, parameters, english description
+* Cart route: POST
+   * Url: /cart
+   * Input 
+```
+{“barcodes”:[“11111111”, “1111111111111”], barcodeType: [“ean8”, “ean13”], “quantities”: [1, 2], “session”: ”abc”, “businessID”:”1”}
+```
 
 * Cart route: POST
    * Url: /cart

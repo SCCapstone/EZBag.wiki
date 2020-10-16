@@ -37,7 +37,7 @@ We will create two separate SPAs. The customer-facing portion of our project, wh
 
 
 
-### REST API Documentation
+### [REST API Documentation](https://github.com/SCCapstone/EZBag/wiki/REST-API-Documentation)
 
 
 ### Web App Views

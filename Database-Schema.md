@@ -10,14 +10,8 @@ The Cart collection will store all carts which were checked out at a particular 
 ```
 {
 "_id":"5f698fa8da276d5e59e80ef3",
-"productIDs":[
-"5f66fd980cf2ad3955343c9d",
-"5f66fd9dskfd38d8f8ajdjf3"
-],
-"quantities":[
-1,
-1
-],
+"productIDs":["5f66fd980cf2ad3955343c9d","5f66fd9dskfd38d8f8ajdjf3"],
+"quantities":[1,1],
 "businessID":"1",
 "subtotal":10.99,
 "session":"123234667779493202736282",

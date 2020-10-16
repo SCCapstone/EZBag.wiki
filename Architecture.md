@@ -47,182 +47,71 @@ We will create two separate SPAs. The customer-facing portion of our project, wh
 
 
 ### Web App Views
+#### 1. Scanner View
+ 
+<img src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/1.png" width="20%">
+ 
+___
+ 
+#### 2. Product Card View
+<img src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/2.png" width="20%">
+ 
+___
+ 
+#### 3. Cart Checkout View
+ 
+<img src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/3.png" width="20%">
+ 
+___
+ 
+#### 4. Completed Checkout View
+ 
+<img src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/4.png" width="20%">
+ 
+___
+ 
+#### 5. Product search functionality
+ 
+<img src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/5.png" width="20%">
+ 
+___
+ 
+#### 6. Business owner / employee login (to access live checkout and/or sales dashboards)
+ 
+<img src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/6.png" width="20%">
+ 
+_
+ 
+#### 7. Business Home View
+ 
+<img src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/7.png" width="20%">
+ 
+___
+ 
+#### 8. Business Sales Dashboard View
+<img src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/8.png" width="20%">
+ 
+___
+ 
+#### 9. Live Customer Checkout View
+<img src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/9.png" width="20%">
+ 
+___
+ 
+#### 10. Cart Verification View
+<img src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/10.png" width="20%">
+ 
+___
+ 
+#### 11. New Business Onboarding View
+<img src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/11.png" width="20%">
+ 
+___
+ 
+ 
+#### 12. New Business Onboarding Confirmation View
+<img src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/12.png" width="20%">
+ 
+___
 
 
----
-
-### Database Schema
-Below is our database schema.  We are using Mongo to construct our database.  It is a document based database schema.
-Cart Collection
-_id: Varchar |  barcodes: Number | barcodeTypes: Varchar | quantities: Number | businessID: Number | subtotal: Number | session: Number
-The Cart collection will store the various items a user scans as they shop as well as the store they are shopping in and the balance of the cart.
-
-```
-{
- "_id":"5f698fa8da276d5e59e80ef3",
- "barcodes":[
-    "12345678",
-    "1111111111111"
- ],
- "barcodeTypes":[
-    "ean8",
-    "ean13"
- ],
- "quantities":[
-    1,
-    1
- ],
- "businessID":"1",
- "subtotal":10.99,
- "session":"123234667779493202736282",
- "tax":0.6594,
- "total":11.6494,
- "time":"1600753576145"
-}
-```
-Product Collection
-_id: Varchar | barcode: Number | barcodeType: Varchar | name: Varchar | price: Number | description: Varchar | businessID: Number | time: Number
-The product collection holds the price and barcode information for a product and links it to a particular business.
-```
-{
- "_id":"5f66fd980cf2ad3955343c9d",
- "barcode":"9781401953119",
- "barcodeType":"ean13",
- "name":"Becoming Supernatural, How Common People Are Doing The Uncommon",
- "price":8.99,
- "description":"By Dr. Joe Dispenza",
- "businessID":"1",
- "time":"1600585112772"
-}
-Info Collection
-_id: Varchar | email: Varchar | phone: Number | time: Number
-The info collection will hold a customer’s contact information. 
- "_id":"5f5db9892585ed27519a387b",
- "email":"blakeedwards823@gmail.com",
- "phone":"8603337654",
- "time":"1599977865352"
-}
-```
-Event Collection
-_id: Varchar | type: Varchar | barcode: Number | session: Number | time: Number
-The event collection will link a scanned item to a customer and place it in their cart.
-```
-{
- "_id":"5f698dccda276d5e590a174d",
- "type":"customerScannedItem",
- "barcode":"670433093101",
- "session":"123234667779493202736283",
- "time":"1600753100108"
-}
-```
-
----
-
-### List of Common Queries
-* Create 
-* Insert
-* SELECT 
-* Update
-* ### [Views](https://github.com/SCCapstone/EZBag/wiki/Requirements)
-* Scanner View
-* Product Card View
-* Cart Checkout View
-* Completed Checkout View
-* Product Search View
-* Business Login View
-* Business Home View
-* Business Sales Dashboard View
-* Live Customer Checkout View
-* Cart Verification View
-* New Business on-boarding (create account) View
-* New Business on-boarding confirmation view 
-
-
-
-
-
-
-
-
-
-
-Services
-* Database Service
-* Caching Service
-* Checkout Service
-* Endpoint Test Service
-
-
-Routes
-* POST
-* /lookup
-* Accepts
-   * {“barcode”: “12345678”}
-* Returns
-   * {“found”: False}
-   * {“found”: True, “name”: “product name”, “price”: 10.99, “description”: “this product...”, “brand”: “company x”}
-
-
-* POST
-* /cart
-* Accepts
-   * {“cart”: [
-{“quantity”:”1”, “barcode”:”12345677”},
-{“quantity”:”2”, “barcode”:”12345678”},
-{“quantity”:”3”, “barcode”:”12345679”}                                              ]}
-   * Returns
-   * {“subtotal”: 39.13, “tax”: 10.00, “total”:49.13}
-
-
-
-
-
-
-   * POST
-   * /info
-   * Accepts
-   * {“phone”: 8888888888, “email”: null}
-   * {“phone”: null, “email”: “me@gmail.com”}
-   * {“phone”: 8888888888, “email”: “me@gmail.com”}
-   * Returns
-   * {“phone-valid”: True/False, “email-valid”: null}
-   * {“phone-valid”: null, “email-valid”: True/False}
-
-
-   * POST
-   * QR code contains UUID that is used to query this endpoint to confirm products in customer’s cart and verify payment
-   * /receipt
-   * Accepts
-   * {“UUID”: 1234567898765432}
-   * Returns
-   * {“cart”: [
-{“quantity”:”1”, “name”: “product name”, “uri”: “link to image”, “price”: 10.99, “description”: “this product...”, “brand”: “company x”},
-{“quantity”:”3”, “name”: “product name”, “uri”: “link to image”, “price”: 10.99, “description”: “this product...”, “brand”: “company x”}],
-“total”: 49.13, “paid”: True}
-   * {“cart”: [], “total”: null, “paid”: False}
-
-
-      * POST
-      * /event
-      * Accepts
-      * {“UUID”: 1234567898765432}
-      * Returns
-      * {“cart”: [
-{“quantity”:”1”, “name”: “product name”, “uri”: “link to image”, “price”: 10.99, “description”: “this product...”, “brand”: “company x”},
-{“quantity”:”3”, “name”: “product name”, “uri”: “link to image”, “price”: 10.99, “description”: “this product...”, “brand”: “company x”}],
-“total”: 49.13, “paid”: True}
-      * {“cart”: [], “total”: null, “paid”: False}
-
-
-
-
-         * POST
-         * /event
-         * Accepts
-         * {“UUID”: 1234567898765432}
-         * Returns
-         * {“cart”: [
-{“quantity”:”1”, “name”: “product name”, “uri”: “link to image”, “price”: 10.99, “description”: “this product...”, “brand”: “company x”},
-{“quantity”:”3”, “name”: “product name”, “uri”: “link to image”, “price”: 10.99, “description”: “this product...”, “brand”: “company x”}],
-“total”: 49.13, “paid”: True}
-         * {“cart”: [], “total”: null, “paid”: False}

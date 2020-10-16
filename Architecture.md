@@ -21,7 +21,7 @@ We will create two separate SPAs. The customer-facing portion of our project, wh
 
 ---
 
-### [List of Common Queries]()
+### [List of Common Queries](https://github.com/SCCapstone/EZBag/wiki/List-of-Common-Queries)
 
 
 

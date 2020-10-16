@@ -1,6 +1,4 @@
 
-### REST API Documentation
-* Methods, parameters, english description
 #### Cart route: POST
    * Url: /cart
    * Input 

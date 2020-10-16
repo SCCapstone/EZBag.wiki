@@ -1,5 +1,5 @@
 
-#### Cart route: POST
+### Cart route: POST
    * Url: /cart
    * Input 
 ```
@@ -47,7 +47,7 @@
 
 ---
 
-#### Event Route: POST
+### Event Route: POST
    * Url: /event
    * Input 
 ```
@@ -88,14 +88,14 @@
 
 ---
 
-#### Ping Route: GET
+### Ping Route: GET
    * Url: /ping
    * Input “"
    * Output “pong”
 
 ---
 
-#### Product route: POST
+### Product route: POST
    * Url: /product
    * Input 
 ```
@@ -121,7 +121,7 @@
 
 ---
 
-#### Product query route: POST
+### Product query route: POST
    * Url: /lookup
    * Input 
 ```
@@ -141,7 +141,7 @@
 “businessID”:”1”
 }
 ```
-#### Product Search: POST
+### Product Search: POST
    * Url: /search
    * Input 
 ```
@@ -165,7 +165,7 @@
 ]
 }
 ```
-#### Business Login: POST
+### Business Login: POST
    * Url: /login
    * Input: 
 ```
@@ -186,7 +186,7 @@
 “message”:”failure”
 }
 ```
-#### Business Get Cart List for Verification: POST
+### Business Get Cart List for Verification: POST
    * Url: /businessCarts
    * Input: 
 ```
@@ -200,7 +200,7 @@
 “”
 }
 ```
-#### Business Cart Verification: POST
+### Business Cart Verification: POST
    * Url: /cartVerify
    * Input: 
 ```

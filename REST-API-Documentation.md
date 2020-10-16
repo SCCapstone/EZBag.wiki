@@ -23,7 +23,7 @@
 
 ---
 
-* Customer Info Route: POST
+### Customer Info Route: POST
    * Url: /info
    * Input 
 ```

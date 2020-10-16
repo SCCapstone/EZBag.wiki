@@ -7,27 +7,23 @@ db.product.insertMany([
 	db.product.insertOne(
 { _id: "3jh5k24546k6n3", barcode: “2947849385445”, barcodeType: “ean13”, name: “oreos”, price: 3.99, description: “cookies”, businessID: 2, time: 478373846384 }
 );
-
 -	Read
 db.cart.find(
 { _id: “9d8f57s56776d7” },
 { time: “129472478”, total: 10.54 }
 ); 
-
 -	Update
 db.info.updateOne(
 { _id: “9d8f57s56776d7” },
 		{ $set: { phone: “7845291093”} }
 );
-
 -	Delete
 db.info.deleteMany([
 { _id: “9d8f57s56776d7”, email: “hsjacobs@example.com”, phone: 8513271443, time: 028492839 },
 { _id: “97f57s8646s45a”, email: “mdlake@example.com”, phone: 8724351234, time: 129472478 },
 { _id: “3jh5k24546k6n3”, email: “ktsmith@example.com” , phone: 3057618882, time: 376857393 }
 	]);
-db.info.deleteOne([
+	db.info.deleteOne([
 { _id: “9d8f57s56776d7”, email: “hsjacobs@example.com”, phone: 8513271443, time: 028492839 }
 	]);
-
 Create and Update will need to join tables.

@@ -17,11 +17,11 @@ We will create two separate SPAs. The customer-facing portion of our project, wh
 
 ---
 
-### Database Schema
+### [Database Schema](https://github.com/SCCapstone/EZBag/wiki/Database-Schema)
 
 ---
 
-### List of Common Queries
+### [List of Common Queries]()
 
 
 

@@ -38,12 +38,18 @@ We will create two separate SPAs. The customer-facing portion of our project, wh
          * Dashboard for viewing insights into how many customers are using the EZBag app and sales information
 
 
+---
+
 
 ### [REST API Documentation](https://github.com/SCCapstone/EZBag/wiki/REST-API-Documentation)
+
+---
 
 
 ### Web App Views
 
+
+---
 
 ### Database Schema
 Below is our database schema.  We are using Mongo to construct our database.  It is a document based database schema.
@@ -109,6 +115,8 @@ The event collection will link a scanned item to a customer and place it in thei
  "time":"1600753100108"
 }
 ```
+
+---
 
 ### List of Common Queries
 * Create 

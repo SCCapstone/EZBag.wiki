@@ -42,4 +42,6 @@
     * Created front end application
     * Finalized backend application
 
-
+## October 13th - October 19th
+* Worked on architecture milestone with team
+* Purchased full Twillio subscription

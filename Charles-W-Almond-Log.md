@@ -1,4 +1,6 @@
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-cwalmond)
+**October 15th - October 22nd**
+* Filled out list of common queries for architecture milestone
 
 **October 7th - October 14th**
 * Finalized my personal research project

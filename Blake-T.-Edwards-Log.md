@@ -24,9 +24,10 @@
 ## October 4th - October 11th
 - Upload personal Research Milestone work to website
 - Upload server side payment verification code 
-- Modify firewall to allow communication
-- Create new design mockups on Figma for new requirements
-- Update Requirements wiki page and create issues for each respective feature
+- Modified firewall to allow communication to server
+- Created new design mockups on Figma for new requirements
+- Updated and completed Requirements wiki page and create issues for each respective feature
+- Completed Personal Research Project
 
 ## October 11th - October 18th
 - Completed architecture milestone: finished outlining URLs to be implemented, created complete REST API documentation, outlined Database Schema, created and formatted Architecture wiki page and subpages.

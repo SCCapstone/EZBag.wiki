@@ -29,9 +29,11 @@
 - Update Requirements wiki page and create issues for each respective feature
 
 ## October 11th - October 18th
-- 
+- Completed architecture milestone: finished outlining URLs to be implemented, created complete REST API documentation, outlined Database Schema, created and formatted Architecture wiki page and subpages.
+- Started Ethical, Legal, and Security Considerations
 
 ## October 18th - October 25th
-- 
+- Complete Source Control milestone with team
+- Complete Ethical. Legal, and Security Concerns document and wiki page
 
 

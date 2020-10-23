@@ -37,4 +37,5 @@
 - Complete Source Control milestone with team
 - Complete Ethical. Legal, and Security Concerns document and wiki page
 
+## October 25th - November 1st
 

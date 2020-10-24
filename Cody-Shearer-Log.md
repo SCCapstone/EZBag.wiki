@@ -1,6 +1,10 @@
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-CJShearer/)
 * SPA with tic-tac-toe using Vue and [Vue Material Design](https://vuematerial.io/).
+### Oct. 24, 2020 - Oct. 31, 2020
+
 ### Oct 16, - Oct. 23, 2020
+- Merged changes and resolved merge-conflicts for source-control milestone
+- Helped Blake and Will create readme for source-control milestone
 - Added/formatted wiki page for database schema.
 - Added and modified some collections in database schema for architecture milestone. 
 

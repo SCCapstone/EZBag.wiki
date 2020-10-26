@@ -50,3 +50,4 @@
 * Added independent research services to shared repo
 * Added SMSService to shared repo
 * Added EmailService to shared repo
+* Completed source control milestone

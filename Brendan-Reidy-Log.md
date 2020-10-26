@@ -45,3 +45,8 @@
 ## October 13th - October 19th
 * Worked on architecture milestone with team
 * Purchased full Twillio subscription
+
+## October 20th - October 26th
+* Added independent research services to shared repo
+* Added SMSService to shared repo
+* Added EmailService to shared repo

@@ -1,4 +1,3 @@
-# Security Issues
 ### Identify sensitive information kept by your software. Explain how you plan to protect it .
 
 Currently the only sensitive information we store in our database would be customer and business emails and contact information. All information would be collected over HTTPS (using an SSL certificate) keeping communications encrypted and secure.

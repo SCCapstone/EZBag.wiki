@@ -1,6 +1,7 @@
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-CJShearer/)
 * SPA with tic-tac-toe using Vue and [Vue Material Design](https://vuematerial.io/).
 ### Oct. 24, 2020 - Oct. 31, 2020
+- Wrote [Ethical Issues wiki](https://github.com/SCCapstone/EZBag/wiki/Ethical-Issues)
 
 ### Oct 16, - Oct. 23, 2020
 - Merged changes and resolved merge-conflicts for source-control milestone

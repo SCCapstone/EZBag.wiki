@@ -58,3 +58,4 @@
     * Made sure every team member received the properties file
     * Made sure every team member could launch the application with no errors in the console
 * Explored Twilio API further
+* Worked on legal issues milestone

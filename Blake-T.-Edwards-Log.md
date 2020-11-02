@@ -44,6 +44,7 @@
 - Created team plan for what needs to get done for PoC milestone and added issues to complete to the new POC project page
 
 ## November 1st - 8th
+- Complete the PoC PowerPoint presentation for PoC demo
 - Assign all POC project page issues to team members
 - Complete 4 of my assigned issues
 

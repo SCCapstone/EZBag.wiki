@@ -35,7 +35,22 @@
 
 ## October 18th - October 25th
 - Complete Source Control milestone with team
-- Complete Ethical. Legal, and Security Concerns document and wiki page
+- Complete Ethical, Legal, and Security Concerns document and wiki page
 
 ## October 25th - November 1st
+- Completed the source control milestone
+- Fleshed out and completed the Legal concerns document wiki page
+- Completed the Ethical, Legal, and Security concerns document on wiki page
+- Created team plan for what needs to get done for PoC milestone and added issues to complete to the new POC project page
 
+## November 1st - 8th
+- Assign all POC project page issues to team members
+- Complete 4 of my assigned issues
+
+## November 8th - 15th
+
+## November 15th - 22nd
+
+## November 22nd - 29th
+
+## November 29th - December 6th

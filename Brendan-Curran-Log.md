@@ -22,3 +22,7 @@
 ## -Wrote database schema for architecture milestone
 ## -Worked with team to complete architecture milestone
 ## -Created Ethical, Legal, and Security Considerations Milestone wikis
+# Oct 19 - Oct 25
+## -Worked with team to get tomcat running 
+# Oct 26 - Nov 1
+## -Worked with team on PoC powerpoint presentation 

@@ -1,6 +1,7 @@
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-cwalmond)
 **October 31st - November 7th**
 * Created the PoC demo powerpoint with the team (excluding the demo video)
+
 **October 23rd - October 30th**
 * Set up my machine with tomcat and jersey
 * Created the Security Considerations for the Ethical, legal, and security considerations milestone

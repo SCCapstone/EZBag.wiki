@@ -3,6 +3,7 @@
 
 ### Nov 1, 2020 - Nov. 7, 2020
 - Began [work](https://github.com/SCCapstone/EZBag/issues/29) on cart checkout view.
+- Finished setting up back-end and got Blake's tests imported into postman.
 
 ### Oct. 24, 2020 - Oct. 31, 2020
 - Wrote [Ethical Issues wiki](https://github.com/SCCapstone/EZBag/wiki/Ethical-Issues)

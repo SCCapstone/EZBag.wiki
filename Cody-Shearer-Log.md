@@ -3,7 +3,10 @@
 ### Oct. 24, 2020 - Oct. 31, 2020
 - Wrote [Ethical Issues wiki](https://github.com/SCCapstone/EZBag/wiki/Ethical-Issues)
 
-### Oct 16, - Oct. 23, 2020
+### Nov 1, 2020 - Nov. 7, 2020
+- Began [work](https://github.com/SCCapstone/EZBag/issues/29) on cart checkout view.
+
+### Oct 16, 2020 - Oct. 23, 2020
 - Merged changes and resolved merge-conflicts for source-control milestone
 - Helped Blake and Will create readme for source-control milestone
 - Added/formatted wiki page for database schema.

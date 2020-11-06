@@ -26,3 +26,7 @@
 ## -Worked with team to get tomcat running 
 # Oct 26 - Nov 1
 ## -Worked with team on PoC powerpoint presentation 
+# Nov 2 - Nov 8
+## -Troubleshot postman
+## -Made successful post request with postman
+## -Began work coding

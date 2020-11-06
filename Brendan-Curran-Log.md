@@ -29,4 +29,4 @@
 # Nov 2 - Nov 8
 ## -Troubleshot postman
 ## -Made successful post request with postman
-## -Began work coding
+## -Began work coding clerk side cart view

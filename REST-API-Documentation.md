@@ -4,19 +4,19 @@
    * Input 
 ```
 {
-“Barcodes”: [“11111111”, “1111111111111”], 
-“barcodeType”: [“ean8”, “ean13”], 
-“quantities”: [1, 2], 
-“session”: ”abc”, 
-“businessID”: ”1”
+"Barcodes": ["11111111", "1111111111111"], 
+"barcodeType": ["ean8", "ean13"], 
+"quantities": [1, 2], 
+"session": "abc", 
+"businessID": "1"
 }        
 ```
    * Output 
 ``` 
 {
-“Total”:”9.99”,
-”subtotal”:”8.90”, 
-“tax”: “1.09”
+"Total":"9.99",
+"subtotal":"8.90", 
+"tax": "1.09"
 }
 ```
    * Takes barcodes and quantities as input and returns total and subtotal
@@ -28,20 +28,20 @@
    * Input 
 ```
 {
-“email”:”abc@def.com”,
-”phone”:”5557891234”, 
-“businessID”:”1”
+"email":"abc@def.com",
+"phone":"5557891234", 
+"businessID":"1"
 }
 ```
    * Output 
 ```
 {
-“Message”: ”success”
+"Message": "success"
 }
 ```
 ```
 {
-“message”:”failure”
+"message":"failure"
 }
 ```
 
@@ -52,37 +52,37 @@
    * Input 
 ```
 {
-“Session”: ”15386831681”,
-“type”:”customerScannedItem”,
-”barcode”:”abc”, 
-“businessID”:”1”
+"Session": "15386831681",
+"type":"customerScannedItem",
+"barcode":"abc", 
+"businessID":"1"
 }
 ```
 ```
 {
-“Session”:”15386831681”,
-“type”:”customerAddedItemToCart”,
-”barcode”:”abc”, 
-“businessID”:”1”
+"Session":"15386831681",
+"type":"customerAddedItemToCart",
+"barcode":"abc", 
+"businessID":"1"
 } 
 ```
 ```
 {
-“Session”:”15386831681”,
-“type”:”customerRemovedItemToCart”,
-”barcode”:”abc”, 
-“businessID”:”1”
+"Session":"15386831681",
+"type":"customerRemovedItemToCart",
+"barcode":"abc", 
+"businessID":"1"
 }
 ```
    * Output 
 ```
 {
-“Message”: ”success”
+"Message": "success"
 }
 ```
 ```
 {
-“Message”: ”failure”
+"Message": "failure"
 }
 ```
 
@@ -90,8 +90,8 @@
 
 ### Ping Route: GET
    * Url: /ping
-   * Input “"
-   * Output “pong”
+   * Input ""
+   * Output "pong"
 
 ---
 
@@ -100,22 +100,22 @@
    * Input 
 ```
 {
-“barcode”:”abc”,
-”name”:”chip”,
-”price”:”5.99”,
-”description”:”good ole chips”,
-“businessID”:”1”
+"barcode":"abc",
+"name":"chip",
+"price":"5.99",
+"description":"good ole chips",
+"businessID":"1"
 }
 ```
    * Output 
 ```
 {
-“Message”: ”success”
+"Message": "success"
 }
 ```
 ```
 {
-“Message”: ”failure”
+"Message": "failure"
 }
 ```
 
@@ -126,19 +126,19 @@
    * Input 
 ```
 {
-“barcode”: “1111111111111” ,
-“barcodeType”: “ean13”, 
-“businessID”:”1”
+"barcode": "1111111111111" ,
+"barcodeType": "ean13", 
+"businessID":"1"
 }
 ```
    * Output 
 ```
 {
-“barcode”:”abc”,
-”name”:”chip”,
-”price”:”5.99”,
-”description”:”good ole chips”,
-“businessID”:”1”
+"barcode":"abc",
+"name":"chip",
+"price":"5.99",
+"description":"good ole chips",
+"businessID":"1"
 }
 ```
 ### Product Search: POST
@@ -146,20 +146,20 @@
    * Input 
 ```
 {
-“query”: ”jeff”
+"query": "jeff"
 }
 ```
    * Output 
 ```
 {
-“match”: [
+"match": [
         {
-“barcode”:”abc”,
-“barcodeType”: “ean13”
-”name”: ”jeff’s chip”,
-”price”:”5.99”,
-”description”:”good ole chips”,
-“businessID”:”1”
+"barcode":"abc",
+"barcodeType": "ean13"
+"name": "jeff’s chip",
+"price":"5.99",
+"description":"good ole chips",
+"businessID":"1"
 },
 … (<= 20 matching products returned)
 ]
@@ -170,20 +170,20 @@
    * Input: 
 ```
 {
-“username”: “employee1”, 
-“password”: “mystrongpassword”
+"username": "employee1", 
+"password": "mystrongpassword"
 }
 ```
    * Output: 
 ```
 {
-“message”: “success”,
-“token”: “ads2ghaFK9TDasADFbjk”
+"message": "success",
+"token": "ads2ghaFK9TDasADFbjk"
 } 
 ```
 ```
 {
-“message”:”failure”
+"message":"failure"
 }
 ```
 ### Business Get Cart List for Verification: POST
@@ -191,13 +191,13 @@
    * Input: 
 ```
 {
-“token”: “ads2ghaFK9TDasADFbjk”
+"token": "ads2ghaFK9TDasADFbjk"
 }
 ```
    * Output 
 ```
 {
-“”
+""
 }
 ```
 ### Business Cart Verification: POST
@@ -205,14 +205,14 @@
    * Input: 
 ```
 {
-“token”: “ads2ghaFK9TDasADFbjk”
+"token": "ads2ghaFK9TDasADFbjk"
 }
 ```
    * Output: 
 ```
 {
-“cartNumbers”: [35, 34, 33, 32],
-“cartTime”: [1602699192112, 1602699192111, 1602699192109, 1602699192105]
+"cartNumbers": [35, 34, 33, 32],
+"cartTime": [1602699192112, 1602699192111, 1602699192109, 1602699192105]
 }
 ```
 

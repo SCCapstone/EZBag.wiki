@@ -52,10 +52,15 @@
 * Added EmailService to shared repo
 * Completed source control milestone
 
-## October 27th - November 3th
+## October 27th - November 2nd
 * Helped team set up TomCat and Jersey
     * Made sure every team member had the most recent version of the project
     * Made sure every team member received the properties file
     * Made sure every team member could launch the application with no errors in the console
 * Explored Twilio API further
 * Worked on legal issues milestone
+
+## November 3rd - November 9th
+    * Worked on implementing SMS and Email receipt service
+    * Added debugging features for SMS and Email service's
+    * Worked on front end item pop-up for scanning items

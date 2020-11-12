@@ -1,7 +1,11 @@
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-CJShearer/)
 * SPA with tic-tac-toe using Vue and [Vue Material Design](https://vuematerial.io/).
 
-### Nov 1, 2020 - Nov. 7, 2020
+### Nov. 8, 2020 - Nov. 14, 2020
+- Added state management for product quantity in cart. 
+- Made simple demo for generating list of items given cart using vuex (state management) and vuetify (material components).
+
+### Nov. 1, 2020 - Nov. 7, 2020
 - Began [work](https://github.com/SCCapstone/EZBag/issues/29) on cart checkout view.
 - Finished setting up back-end and got Blake's tests imported into postman.
 

@@ -2,7 +2,8 @@
 * SPA with tic-tac-toe using Vue and [Vue Material Design](https://vuematerial.io/).
 
 ### Nov. 8, 2020 - Nov. 14, 2020
-- Added state management for product quantity in cart. 
+- ["Vue-router-ified"](https://github.com/SCCapstone/EZBag/commit/f97a5ad940498f5467f67759c37d4ca25b0e45a2) the demo to make it support multiple pages.
+- Added [state management for product quantity in cart](https://github.com/SCCapstone/EZBag/commit/754c728d579d33b372dc24e2d7174a44808d8d4f). 
 - Made simple demo for generating list of items given cart using vuex (state management) and vuetify (material components).
 
 ### Nov. 1, 2020 - Nov. 7, 2020

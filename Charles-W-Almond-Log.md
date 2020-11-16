@@ -1,6 +1,6 @@
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-cwalmond)
 **November 8th - November 15th**
-* Continued work on PoC features (search bar)
+* Continued work on PoC features (search bar-Product Search Functionality)
 
 **October 31st - November 7th**
 * Created the PoC demo powerpoint with the team (excluding the demo video)

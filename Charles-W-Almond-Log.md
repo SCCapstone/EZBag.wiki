@@ -1,6 +1,10 @@
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-cwalmond)
+**November 8th - November 15th**
+* Continued work on PoC features (search bar)
+
 **October 31st - November 7th**
 * Created the PoC demo powerpoint with the team (excluding the demo video)
+* Started working on PoC features
 
 **October 23rd - October 30th**
 * Set up my machine with tomcat and jersey

@@ -30,3 +30,5 @@
 ## -Troubleshot postman
 ## -Made successful post request with postman
 ## -Began work coding clerk side cart view
+# Nov 9 - Nov 15
+## - Continued work coding clerk side cart view

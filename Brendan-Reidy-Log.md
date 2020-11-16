@@ -64,3 +64,7 @@
     * Worked on implementing SMS and Email receipt service
     * Added debugging features for SMS and Email service's
     * Worked on front end item pop-up for scanning items
+
+## November 10th - November 16th
+    * Set up VUE on personal machine
+    * Worked on converting plain javascript webpages to VUE webpages

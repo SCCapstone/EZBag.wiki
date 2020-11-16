@@ -1,6 +1,10 @@
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-CJShearer/)
 * SPA with tic-tac-toe using Vue and [Vue Material Design](https://vuematerial.io/).
 
+### Nov. 15, 2020 - Nov, 22, 2020
+- Added TODOs for future work in checkout view and cart store module
+- Refactored and added some functions to the cart store module 
+
 ### Nov. 8, 2020 - Nov. 14, 2020
 - ["Vue-router-ified"](https://github.com/SCCapstone/EZBag/commit/f97a5ad940498f5467f67759c37d4ca25b0e45a2) the demo to make it support multiple pages.
 - Added [state management for product quantity in cart](https://github.com/SCCapstone/EZBag/commit/754c728d579d33b372dc24e2d7174a44808d8d4f). 

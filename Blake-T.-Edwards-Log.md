@@ -49,8 +49,15 @@
 - Complete 4 of my assigned issues
 
 ## November 8th - 15th
+- Assigned all group members project issue cards on the Project page
+- Completed all but one of my assigned cards on Team Project page (through this GitHub repo)
+- Installed and began learning the Vue Framework
+- Integrated VanillaJs work into basic Vue project
 
 ## November 15th - 22nd
+- Working with team to integrate previous VanillaJs work to Vue Framework
+- Merging all team member's Vue work together into SVA
+- Completing >= 10% of project for the final milestone
 
 ## November 22nd - 29th
 

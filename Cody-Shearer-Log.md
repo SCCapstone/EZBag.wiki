@@ -2,6 +2,7 @@
 * SPA with tic-tac-toe using Vue and [Vue Material Design](https://vuematerial.io/).
 
 ### Nov. 15, 2020 - Nov, 22, 2020
+- Separated product component from cart for re-usability in other views 
 - Added product quantity related functions to checkout view
 - Added TODOs for future work in checkout view and cart store module
 - Refactored and added some functions to the cart store module 

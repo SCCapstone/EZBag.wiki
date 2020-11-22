@@ -60,5 +60,8 @@
 - Completing >= 10% of project for the final milestone
 
 ## November 22nd - 29th
+- Adding Vue Router for navigation between views 
+- Developing login page
+- Developing backend login system
 
 ## November 29th - December 6th

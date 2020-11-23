@@ -68,3 +68,7 @@
 ## November 10th - November 16th
 * Set up VUE on personal machine
 * Worked on converting plain javascript webpages to VUE webpages
+
+## November 17th - November 23rd
+* Got frontend receipt page working in VUE
+* Combined frontend work with teams work to create a standalone VUE page 

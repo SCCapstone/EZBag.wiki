@@ -1,5 +1,8 @@
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-CJShearer/)
 * SPA with tic-tac-toe using Vue and [Vue Material Design](https://vuematerial.io/).
+### Nov. 23, 2020 - Nov, 30, 2020
+- added display of cart total (subtotal and tax) to cart view
+- added methods for capturing tax associated with cart
 
 ### Nov. 15, 2020 - Nov, 22, 2020
 - Separated product component from cart for re-usability in other views 

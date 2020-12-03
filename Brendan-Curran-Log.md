@@ -31,4 +31,9 @@
 ## -Made successful post request with postman
 ## -Began work coding clerk side cart view
 # Nov 9 - Nov 15
-## - Continued work coding clerk side cart view
+## -Continued work coding clerk side cart view
+# Nov 16 - Nov 29
+## -Continued work coding clerk side cart view but didn't get much done due to Thanksgiving, Tests, and Corona
+# Nov 30 - Dec 13
+## -Finished cart verification
+## -General help for POC 

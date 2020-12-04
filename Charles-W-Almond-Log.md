@@ -4,6 +4,7 @@
 
 **November 16th - November 23rd**
 * Continued work on product search view
+* Converted work on search view to Vue
 
 **November 8th - November 15th**
 * Continued work on PoC features (search bar-Product Search Functionality)

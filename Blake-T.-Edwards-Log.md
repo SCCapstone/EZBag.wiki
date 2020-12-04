@@ -65,3 +65,11 @@
 - Developing backend login system
 
 ## November 29th - December 6th
+- Fully integrated scanner into Vue Js
+- Added new scanner page to router
+- Re-integrated API calls for product lookup with Vue implementation of scanner
+- Updated backend to not require barcodeType upon lookup and product insert
+- Updated backend to accept tax property for each product
+- Added tax property to frontend product and total calculations
+- Worked out multiple frontend bugs
+

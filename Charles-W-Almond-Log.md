@@ -1,4 +1,10 @@
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-cwalmond)
+**November 24th - December 4th**
+* Worked on displaying items on the search view
+
+**November 16th - November 23rd**
+* Continued work on product search view
+
 **November 8th - November 15th**
 * Continued work on PoC features (search bar-Product Search Functionality)
 

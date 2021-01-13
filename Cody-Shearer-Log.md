@@ -1,4 +1,8 @@
+### Jan. 13, 2021 - Jan. 20, 2021
+- updated issues to reflect expectations for beta release
+
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-CJShearer/)
+
 * SPA with tic-tac-toe using Vue and [Vue Material Design](https://vuematerial.io/).
 ### Nov. 23, 2020 - Nov. 30, 2020
 - added display of cart total (subtotal and tax) to cart view

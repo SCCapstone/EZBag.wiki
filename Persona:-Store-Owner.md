@@ -1,5 +1,5 @@
 ## Dillan Hodge
-![Picture of Dillan Hodge](https://github.com/SCCapstone/EZBag/blob/master/Wiki/images/4.png)
+![Picture of Dillan Hodge](images/personas/4.png)
 - Name: Dillan Hodge
 - Age: 35 year old
 - Professional Title: Store Owner

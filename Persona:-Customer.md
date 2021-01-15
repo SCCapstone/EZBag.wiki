@@ -1,5 +1,5 @@
 ## Alberto Cole
-![customer](https://github.com/SCCapstone/EZBag/blob/master/Wiki/images/2.png)
+![customer](images/personas/2.png)
 - Name: Alberto Cole
 - Age: 28 years old
 - Income: 80k < income < 150k

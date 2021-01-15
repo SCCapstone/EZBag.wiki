@@ -2,7 +2,7 @@
 
 ### 1. Scanner View
 
-<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/1.png" width="20%">
+<img align="left" src="images/design/1.png" width="20%">
 
 1.1 [User can scan product barcode](https://github.com/SCCapstone/EZBag/issues/18)<br>
 1.2 [User can go to checkout cart view](https://github.com/SCCapstone/EZBag/issues/20)<br>

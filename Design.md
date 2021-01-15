@@ -3,7 +3,7 @@
 ## App Views
 ### Product Scanner View
 <div>
-<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/1.png">
+<img align="left" src="images/design/1.png">
 
 * This screen is a full camera view with blue bar used to scan the barcode of any given product. 
 * Once you scan an item, the scanned product view will pop up that allows you to edit the amount of products you want and confirm or cancel. 
@@ -17,7 +17,7 @@ ___
 
 ### Scanned Product View
 
-<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/2.png">
+<img align="left" src="images/design/2.png">
 
 * Once a product is scanned this screen will appear
 * This screen is used to confirm the item you intend to add to your cart with the confirm button located below the item quantity
@@ -30,7 +30,7 @@ ___
 
 ### Cart Checkout View
 
-<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/3.png">
+<img align="left" src="images/design/3.png">
 
 * This view will be displayed to the user when they are preparing to pay for the items they have scanned or are just reviewing what has been scanned. The view will be broken into two subsections:
 * List View: this view will contain a list of items in the cart, separated into “cards.” Each card will contain the item’s description, price, and quantity.
@@ -42,7 +42,7 @@ ___
 
 ### Completed Checkout View
 
-<img align="left" src="https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/4.png">
+<img align="left" src="images/design/4.png">
 
 * This view is shown to the user when they have successfully paid for their items
 * The user can enter their phone number and or email for a text/email receipt
@@ -52,7 +52,7 @@ ___
 ___
 
 ## View Flow
-![Scanner View](https://github.com/SCCapstone/EZBag/blob/master/Wiki/Design/flow.png)
+![Scanner View](images/design/flow.png)
 
 ## Color Scheme
 - \#FAFAFA - clickable buttons

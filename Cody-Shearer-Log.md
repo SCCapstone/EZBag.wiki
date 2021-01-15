@@ -1,4 +1,7 @@
 ### Jan. 13, 2021 - Jan. 20, 2021
+- moved wiki images to wiki repo: https://github.com/SCCapstone/EZBag.wiki.git
+- removed stale branches
+- removed old folders in Frontend
 - updated issues to reflect expectations for beta release
 
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-CJShearer/)

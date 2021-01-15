@@ -1,5 +1,5 @@
 ## Josh Young
-![cashier](https://github.com/SCCapstone/EZBag/blob/master/Wiki/images/3.png)
+![cashier](images/personas/3.png)
 - Name: Josh Young
 - Age: 20 years old
 - Income: $27k

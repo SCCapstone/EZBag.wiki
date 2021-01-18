@@ -37,3 +37,8 @@
 # Nov 30 - Dec 13
 ## -Finished cart verification
 ## -General help for POC 
+# Jan 11-17
+## -Discussed semester with team and reviewed upcoming milestones
+# Jan 18-24
+## -Discussed testing methods for web app
+## -Explored Sellenium as possible behavioral testing tool

@@ -42,3 +42,5 @@
 # Jan 18-24
 ## -Discussed testing methods for web app
 ## -Explored Sellenium as possible behavioral testing tool
+## -Installed cypress
+## -Troubleshot testing using cypress

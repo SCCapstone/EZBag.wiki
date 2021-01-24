@@ -1,4 +1,5 @@
 ### Jan. 21, 2021 - Jan. 28, 2021
+- added more explanation and better formatting for testing section of readme
 - added behavioral testing for the customer frontend using cypress
 
 ### Jan. 13, 2021 - Jan. 20, 2021

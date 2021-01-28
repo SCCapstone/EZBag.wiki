@@ -2,7 +2,6 @@
 
 **January 21th - January 28th**
 * Frontend work for the Business Onboarding View
-* 
 
 **January 13th - January 20th**
 * Discussed Features to add to beta features milestone and added them to the project

@@ -72,4 +72,41 @@
 - Updated backend to accept tax property for each product
 - Added tax property to frontend product and total calculations
 - Worked out multiple frontend bugs
+- Created backend function to send digital receipts to customers after checkout
+- Deployed working proof of concept
+
+## December 6th - December 13th
+- No milestones due, break
+
+## December 13th - December 20th
+- No milestones due, break
+
+## December 20th - December 27th
+- No milestones due, break
+
+## December 27th - January 3rd
+- No milestones due, break
+
+## January 3rd - January 10th
+- No milestones due, break
+
+## January 10th - January 17th
+- Closed all issues that should have been closed last semester
+- Added more known issues from Proof of Concept release
+- Removed dependency that was not needed and had security vulnerability
+
+## January 17th - January 24th
+- Researched and chose testing frameworks we will use: Cyprus and JUnit
+- Created unit test with JUnit
+- Created unused behavioral test with Selenium
+
+## January 24th - January 31st
+- Discovered and helped resolve bug caused by deploying code with JUnit tests
+- Added code to startup method of backend to add example product for API unit test
+- Resolved customer info insertion bug 
+- Added session ID to the database insertion for customer info
+- Added branch statements and more descriptive messages to customer info / eReceipt endpoint
+- Working towards dynamic cart total calculation
+
+## January 31st - February 7th
 

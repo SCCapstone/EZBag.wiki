@@ -1,6 +1,6 @@
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-cwalmond)
 
-**January 21th - January 28th **
+**January 21th - January 28th**
 * Frontend work for the Business Onboarding View
 * 
 

@@ -1,4 +1,30 @@
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-cwalmond)
+
+**January 21th - January 28th **
+* Frontend work for the Business Onboarding View
+* 
+
+**January 13th - January 20th**
+* Discussed Features to add to beta features milestone and added them to the project
+* Removed POC milestone label from issues that weren't complete and made some Beta features
+* Assigned myself beta feature issues and started looking into them
+
+**January 5th - January 12th**
+* Researched more into Vue and Vuetify
+
+**December 29th - January 4rd**
+* Nothing Completed
+
+**December 21st - December 28th**
+* Nothing Completed
+
+**December 13th - December 20th
+* Nothing Completed
+
+**December 5th - December 12th**
+* Finished up the POC milestone and updated readme
+
+* Recorded the POC Demo with the group
 **November 24th - December 4th**
 * Worked on displaying items on the search view
 

@@ -12,13 +12,13 @@
 * Researched more into Vue and Vuetify
 
 **December 29th - January 4rd**
-* Nothing Completed
+* Nothing Completed/On Break
 
 **December 21st - December 28th**
-* Nothing Completed
+* Nothing Completed/On Break
 
 **December 13th - December 20th
-* Nothing Completed
+* Nothing Completed/On Break
 
 **December 5th - December 12th**
 * Finished up the POC milestone and updated readme

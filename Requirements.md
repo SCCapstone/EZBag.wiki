@@ -139,14 +139,4 @@ ___
 
 ___
 
-
-### 12. New Business Onboarding Confirmation View
-<img align="left" src="images/design/12.png" width="20%">
-
-12.1 [Business owner / representative of the business thanked for applying to EZBag and informed that we will contact them (We need to verify each business as real, confirm their store is a good fit, and then input all of their inventory to our system before they may begin using the app)](https://github.com/SCCapstone/EZBag/issues/49)<br>
-<br clear="left"/>
-
-___
-
-
  

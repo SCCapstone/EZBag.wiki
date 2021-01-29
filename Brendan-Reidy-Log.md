@@ -72,3 +72,24 @@
 ## November 17th - November 23rd
 * Got frontend receipt page working in VUE
 * Combined frontend work with teams work to create a standalone VUE page 
+
+## November 24th -  November 30th
+* Worked on deploying Webapp to the internet
+* Created self signed HTTPS certificate
+
+## December 1st - December 7th
+* Worked on customer info frontend view in Vue
+* Worked on hiding Scandit module when view is not active
+
+## December 8th - January 11th
+* Hospital & Break
+
+## January 12th - January 18th
+* Worked on frontend popup for Vue
+
+## January 19th - January 25th
+* Created unit test for backend using JUnit test
+
+## January 26th - February 1st
+* Fixed bugs with unit test
+* Created excel file to contain default products to be used for testing

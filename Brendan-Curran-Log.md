@@ -44,3 +44,7 @@
 ## -Explored Sellenium as possible behavioral testing tool
 ## -Installed cypress
 ## -Troubleshot testing using cypress
+# Jan 25-31
+## -Continued work on Merchant side
+# Feb 1-8
+##

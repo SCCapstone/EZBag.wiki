@@ -1,4 +1,5 @@
 ### Jan. 29, 2021 - Feb. 05, 2021
+- completely reorganized and reformatted project readme
 
 ### Jan. 21, 2021 - Jan. 28, 2021
 - [enabled re-scanning of barcodes, removed laser and mirror effect, and fixed duplicate scans](https://github.com/SCCapstone/EZBag/commit/505ecabff740f2ebfed2e4bbfbd65a57dd3cbb1a)

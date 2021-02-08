@@ -1,4 +1,6 @@
 ### Feb. 7, 2021 - Feb. 14, 2021
+- researched vuex-persist filters as alternative to implementing second vuex module for storing previously queried products
+- helped BrendanR find a suitable component for popups
 
 ### Jan. 29, 2021 - Feb. 05, 2021
 - moved usertoken from local storage to a secure key

@@ -109,4 +109,10 @@
 - Working towards dynamic cart total calculation
 
 ## January 31st - February 7th
-
+- Finished dynamic cart total calculation
+- Added consistent status messages on all endpoints
+- Finished user registration route and scheme
+- Updated backend product test to be more accurate and robust
+- Added new user registration test
+- Working towards user login route, token generation, and endpoint access level scheme
+- 

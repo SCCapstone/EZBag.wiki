@@ -1,4 +1,7 @@
+### Feb. 7, 2021 - Feb. 14, 2021
+
 ### Jan. 29, 2021 - Feb. 05, 2021
+- moved usertoken from local storage to a secure key
 - completely reorganized and reformatted project readme
 
 ### Jan. 21, 2021 - Jan. 28, 2021

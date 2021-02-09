@@ -93,3 +93,7 @@
 ## January 26th - February 1st
 * Fixed bugs with unit test
 * Created excel file to contain default products to be used for testing
+
+## February 2nd - February 8th
+* Fixed SMTP issue for hosted webapp
+* Worked in frontend to create popup modal for executing certain actions

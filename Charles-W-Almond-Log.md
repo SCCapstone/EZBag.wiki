@@ -1,4 +1,9 @@
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-cwalmond)
+**February 6th - February 13th**
+* Implemented password component and confirmation with privacy feature for Onboarding View
+
+**January 29th - February 5th**
+* Added components needed for businesses to apply for EZBag in Business Onboarding
 
 **January 21th - January 28th**
 * Frontend work for the Business Onboarding View

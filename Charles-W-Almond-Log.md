@@ -22,7 +22,7 @@
 **December 21st - December 28th**
 * Nothing Completed/On Break
 
-**December 13th - December 20th
+**December 13th - December 20th**
 * Nothing Completed/On Break
 
 **December 5th - December 12th**

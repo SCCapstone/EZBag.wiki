@@ -48,3 +48,5 @@
 ## -Continued work on Merchant side
 # Feb 1-8
 ## -Continued work on Merchant side and working with requesting carts from the backend
+# Feb 9-15
+## -Continued work on Merchant side and working with requesting carts from the backend

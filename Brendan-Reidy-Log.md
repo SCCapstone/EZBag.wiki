@@ -98,6 +98,6 @@
 * Fixed SMTP issue for hosted webapp
 * Worked in frontend to create popup modal for executing certain actions
 
-## February 9th - February 16th
+## February 9th - February 15th
 * Created redirect page based on business ID (each business has it's own business ID and is stored in local storage based on the scanning of a QR code)
 * Helped debug backend and frontend issues with tomcat

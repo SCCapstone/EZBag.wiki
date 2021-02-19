@@ -1,3 +1,6 @@
+### Feb. 15, 20201 - Feb. 22, 2021
+- [entirely refactored](https://github.com/SCCapstone/EZBag/commit/8781fbfb9a4f0a23dc907c8ee91d4d39025d2b6d) vuex module (and all files using vuex): 
+
 ### Feb. 7, 2021 - Feb. 14, 2021
 - researched vuex-persist filters as alternative to implementing second vuex module for storing previously queried products
 - helped BrendanR find a suitable component for popups

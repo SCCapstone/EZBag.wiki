@@ -1,5 +1,7 @@
 ### Feb. 15, 20201 - Feb. 22, 2021
-- [entirely refactored](https://github.com/SCCapstone/EZBag/commit/8781fbfb9a4f0a23dc907c8ee91d4d39025d2b6d) vuex module (and all files using vuex): 
+- [added merchant views to frontend](https://github.com/SCCapstone/EZBag/issues/106) while reorganizing frontend folder
+- [fixed "cart is empty" bug](https://github.com/SCCapstone/EZBag/issues/103), where I was misusing 'context' in vuex actions
+- [entirely refactored](https://github.com/SCCapstone/EZBag/issues/96) vuex module (and all files using vuex): 
 
 ### Feb. 7, 2021 - Feb. 14, 2021
 - researched vuex-persist filters as alternative to implementing second vuex module for storing previously queried products

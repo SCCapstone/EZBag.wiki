@@ -1,4 +1,8 @@
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-cwalmond)
+**February 14th - February 21st**
+* Created the view for the individual cart information page for cart verification
+* Added frontend components for the individual cart view
+
 **February 6th - February 13th**
 * Implemented password component and confirmation with privacy feature for Onboarding View
 

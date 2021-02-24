@@ -50,3 +50,7 @@
 ## -Continued work on Merchant side and working with requesting carts from the backend
 # Feb 9-15
 ## -Continued work on Merchant side and working with requesting carts from the backend
+# Feb 16 - Mar 1
+## -Wrapped up live verification view
+## -Worked with team to integrate verification view into app
+## -Worked with team to get app ready for beta

@@ -21,4 +21,6 @@
         * [Ethical Issues](https://github.com/SCCapstone/EZBag/wiki/Ethical-Issues)
         * [Legal Issues](https://github.com/SCCapstone/EZBag/wiki/Legal-Issues)
         * [Security Considerations](https://github.com/SCCapstone/EZBag/wiki/Security-Considerations)
+    * [Beta Release](https://github.com/SCCapstone/EZBag/wiki/Beta-Release)
+
 

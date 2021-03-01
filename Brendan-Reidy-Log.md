@@ -101,3 +101,19 @@
 ## February 9th - February 15th
 * Created redirect page based on business ID (each business has it's own business ID and is stored in local storage based on the scanning of a QR code)
 * Helped debug backend and frontend issues with tomcat
+
+## February 16th - February 22nd
+* Created popups for various views
+* Created frontend vue login page
+
+## February 23rd - March 1st
+* Created successful signup landing page
+* Created auto-generated message sent to business after registration
+* Hooked up merchant login view with backend
+* Hooked up merchant registration view with backend
+* Worked on cart verification view for merchant
+* Created drop down menu for cart items for merchant
+* Hooked up backend merchant carts route to frontend
+* Hooked up verification route to frontend
+* Created a default user for debugging
+* Deployed to internet

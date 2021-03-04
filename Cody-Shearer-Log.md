@@ -1,7 +1,10 @@
-### Feb. 23, 20201 - Mar. 2, 2021
+### Mar. 3, 2021 - Mar. 10, 2021
+- [Restructured front-end routing to avoid businessID redirect and hacky navbar](https://github.com/SCCapstone/EZBag/issues/115)
+
+### Feb. 23, 2021 - Mar. 2, 2021
 - fixed several long standing bugs related to duplicate scandit instances
 
-### Feb. 15, 20201 - Feb. 22, 2021
+### Feb. 15, 2021 - Feb. 22, 2021
 - [added merchant views to frontend](https://github.com/SCCapstone/EZBag/issues/106) while reorganizing frontend folder
 - [fixed "cart is empty" bug](https://github.com/SCCapstone/EZBag/issues/103), where I was misusing 'context' in vuex actions
 - [entirely refactored](https://github.com/SCCapstone/EZBag/issues/96) vuex module (and all files using vuex): 

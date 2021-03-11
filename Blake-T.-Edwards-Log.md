@@ -116,3 +116,38 @@
 - Added new user registration test
 - Working towards user login route, token generation, and endpoint access level scheme
 - 
+
+## February 7th - February 14th
+- Fixed bug in dynamic cart total calculation
+- Added working JWT Token generation, decoding, and secret key to configuration file
+- Added check for valid user login credentials for token generation
+
+## February 14th - February 21st
+- Completed user registration w/ bug fixes
+- Completed user login with token generation, expiration, and checking of authentication header on merchant routes
+- Completed merchant user get carts function (returning last 24 hours carts)
+- Added verification boolean to cart object inserted via checkout route
+
+## February 21st - February 28th
+- Completed cart verification route for merchant user
+- Completed frontend connection and utilization of objects passed between registration and login routes
+- Created frontend form rules for registration and login pages to ensure correctly formatted email and non-empty fields
+- Helped complete redirect route that saves businessID for the QR code -> customer app transition
+- Added merchant views to frontend and added logic to display correct navigation bar based on if in customer app or logged in merchant side of app
+- Registered and added new Scandit license key
+- Fixed correct display of customer checkout date-time to merchant cart verification view
+- Added autocomplete search bar component to frontend
+- Created routes to perform substring product search and another route to return all products at a store
+- Added ability for customer to select search item and display the product card (as if they just scanned the product's barcode)
+
+## February 28th - March 7th
+- Fixed product card clickaway bug
+- Fixed search bar bugs and formatting
+- Working towards more efficient and secure product search (currently uses route that returns all stores products instead of using substring search route)
+
+## March 7th - March 14th
+- Fixed bug displaying incorrect customer cart total on merchant side and rounding error on cart tax on customer side
+- Adding encryption of user password on frontend (salt/pepper too)
+- Working towards efficient product search
+- 
+

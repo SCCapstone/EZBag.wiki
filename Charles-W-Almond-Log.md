@@ -1,4 +1,14 @@
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-cwalmond)
+**March 10th - March 18th**
+
+**March 2nd - March 9th**
+* Began work on the Business Sales Dashboard
+* Added issues to the release candidate 1 milestone and project
+
+**February 22nd - March 1st**
+* Finished the cart view for businesses
+* Checked for unexpected bugs in the web app for beta release
+
 **February 14th - February 21st**
 * Created the view for the individual cart information page for cart verification
 * Added frontend components for the individual cart view

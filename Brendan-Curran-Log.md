@@ -54,3 +54,6 @@
 ## -Wrapped up live verification view
 ## -Worked with team to integrate verification view into app
 ## -Worked with team to get app ready for beta
+# Mar 2 - Mar 14
+## -Worked with team to finish beta release
+## -Worked with team to begin RC1 release

@@ -1,3 +1,5 @@
+### Mar. 11, 2021 - Mar. 18, 2021
+
 ### Mar. 3, 2021 - Mar. 10, 2021
 - [fixed merchant login route](https://github.com/SCCapstone/EZBag/issues/125)
 - [Investigated alternatives for scandit](https://github.com/SCCapstone/EZBag/issues/126)

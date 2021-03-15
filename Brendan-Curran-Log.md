@@ -57,3 +57,5 @@
 # Mar 2 - Mar 14
 ## -Worked with team to finish beta release
 ## -Worked with team to begin RC1 release
+# Mar 15 - Mar 28
+## -Began work on 404 and not authorized pages

@@ -117,3 +117,11 @@
 * Hooked up verification route to frontend
 * Created a default user for debugging
 * Deployed to internet
+
+## March 2nd - March 8th
+* Created default user on startup
+* Got new license key for Scandit
+* Made email service asynchronous
+
+## March 9th - March 15th
+* Worked on frontend logout button

@@ -59,3 +59,4 @@
 ## -Worked with team to begin RC1 release
 # Mar 15 - Mar 28
 ## -Began work on 404 and not authorized pages
+## -Finished 404 page

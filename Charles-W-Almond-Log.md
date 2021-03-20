@@ -1,5 +1,9 @@
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-cwalmond)
+**March 19th - March 26th**
+* Implemented a group button component to switch between daily, weekly, and monthly sales on the sales chart
+
 **March 10th - March 18th**
+* Created a chart to show business sales for the sales dashboard
 
 **March 2nd - March 9th**
 * Began work on the Business Sales Dashboard

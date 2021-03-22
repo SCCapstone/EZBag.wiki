@@ -149,5 +149,17 @@
 - Fixed bug displaying incorrect customer cart total on merchant side and rounding error on cart tax on customer side
 - Adding encryption of user password on frontend (salt/pepper too)
 - Working towards efficient product search
+
+## March 14th - March 21st
+- Added scanner to merchant side of application 
+- Added new route to accept authenticated merchant product additions to database
+- Added new user registration confirmation link email generation 
+- Completed user registration confirmation flow
+- Working with Brendan towards QR code generation and send after verification
+
+## March 21st - March 28th
+- Completing merchant side product scanner for store specific product listing modifications / additions
+- Completing encryption of password 
+- Added pre-confirmation to example store user
 - 
 

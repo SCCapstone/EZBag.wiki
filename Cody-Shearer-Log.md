@@ -1,3 +1,8 @@
+### Mar. 19, 2021 - Mar. 26, 2021
+- stashed changes for docker-izing app to recover/fix changes in [these](https://github.com/SCCapstone/EZBag/commit/fca537ec71094602da9ec8754cf329c2936c6059) bad [commits](https://github.com/SCCapstone/EZBag/commit/5f54b956edccb698d1279734abfaaebd15668e47)
+- stashed changes for cypress testing to work on [docker-izing app](https://github.com/SCCapstone/EZBag/issues/150)
+- began writing [cypress tests](https://github.com/SCCapstone/EZBag/issues/145)
+
 ### Mar. 11, 2021 - Mar. 18, 2021
 - [fixed lack of camera permissions preventing product card from opening](https://github.com/SCCapstone/EZBag/issues/119)
 ### Mar. 3, 2021 - Mar. 10, 2021

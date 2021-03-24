@@ -125,3 +125,7 @@
 
 ## March 9th - March 15th
 * Worked on frontend logout button
+
+## March 16th - March 22nd
+* Created filter to sort verified & unverified carts
+* Business now receives QR code in email upon successful registration

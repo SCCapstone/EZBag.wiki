@@ -60,3 +60,5 @@
 # Mar 15 - Mar 28
 ## -Began work on 404 and not authorized pages
 ## -Finished 404 page
+## -Finished not authorized vue
+## -Added routes for both pages to router

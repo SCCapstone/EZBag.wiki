@@ -1,3 +1,6 @@
+### Mar. 27, 2021 - Apr. 3, 2021
+- [docker-ized the whole project](https://github.com/SCCapstone/EZBag/commit/536004713299bdefa8deb1aba9dea466c6b29ee1) 
+
 ### Mar. 19, 2021 - Mar. 26, 2021
 - stashed changes for docker-izing app to recover/fix changes in [these](https://github.com/SCCapstone/EZBag/commit/fca537ec71094602da9ec8754cf329c2936c6059) bad [commits](https://github.com/SCCapstone/EZBag/commit/5f54b956edccb698d1279734abfaaebd15668e47)
 - stashed changes for cypress testing to work on [docker-izing app](https://github.com/SCCapstone/EZBag/issues/150)

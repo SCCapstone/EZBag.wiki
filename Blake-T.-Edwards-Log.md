@@ -158,8 +158,15 @@
 - Working with Brendan towards QR code generation and send after verification
 
 ## March 21st - March 28th
-- Completing merchant side product scanner for store specific product listing modifications / additions
-- Completing encryption of password 
+- Completed merchant side product scanner for store specific product listing updates / additions
+- Completed encryption of password with salt on frontend
+- Added new login credentials check using salt in database 
 - Added pre-confirmation to example store user
-- 
+
+## March 28th - April 4th
+- Completing enhancements and bug fixes of merchant side application: removing local store of products, clearing vuex store on logout, adding sales dashboard charts
+- Completing bug fixes on customer side: pause scanning when using search bar 
+- Completing backend bug fixes: QR code go to development and remote user confirmation links
+- Adding backend functionality: deletion of product
+
 

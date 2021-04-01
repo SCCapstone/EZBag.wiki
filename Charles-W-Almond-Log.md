@@ -1,6 +1,7 @@
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-cwalmond)
 **March 27th - April 3rd**
 * Fixed the dynamic chart generation for the Sales Dashboard
+* Added user flow of the web app to the README
 
 **March 19th - March 26th**
 * Implemented a group button component to switch between daily, weekly, and monthly sales on the sales chart

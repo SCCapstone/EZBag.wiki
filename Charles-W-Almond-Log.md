@@ -1,4 +1,6 @@
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-cwalmond)
+**April 4th - April 11th**
+
 **March 27th - April 3rd**
 * Fixed the dynamic chart generation for the Sales Dashboard
 * Added user flow of the web app to the README

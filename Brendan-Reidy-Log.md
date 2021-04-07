@@ -130,7 +130,9 @@
 * Created filter to sort verified & unverified carts
 * Business now receives QR code in email upon successful registration
 
-## March 23rd - March 30th
+## March 23rd - March 29th
 * Worked on sales dashboard view
 * Created backend route for sales dashboard view
 * Fixed redirect link from email verification
+
+## March 31st - April 6th

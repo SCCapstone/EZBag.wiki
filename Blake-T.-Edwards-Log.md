@@ -164,9 +164,22 @@
 - Added pre-confirmation to example store user
 
 ## March 28th - April 4th
-- Completing enhancements and bug fixes of merchant side application: removing local store of products, clearing vuex store on logout, adding sales dashboard charts
-- Completing bug fixes on customer side: pause scanning when using search bar 
-- Completing backend bug fixes: QR code go to development and remote user confirmation links
+- Completed enhancements and bug fixes of merchant side application: removing local store of products, clearing vuex store on logout, adding sales dashboard charts
+- Completed bug fixes on customer side: pause scanning when using search bar 
+- Completed backend bug fixes: QR code go to development and remote user confirmation links
 - Adding backend functionality: deletion of product
+- Added password salting and hashing before insertion in database
+- Completed addition of token authentication on all merchant protected API routes
+- Added business ID to token and completed authentication check to make sure one logged in business owner could not request API for details of another business
+- Updated merchant token to be included in store rather than cookie to prevent CORs
+- Updated Scandit license key
+- Updated landing page to have link to merchant login
+- Created and uploaded v0.9 release notes
+- Fixed CORs error when redirecting to login from email confirmation link
+
+## April 4th - April 11th
+- Cloned DecisionGame repository
+- Performed bug testing and quality assurance
+
 
 

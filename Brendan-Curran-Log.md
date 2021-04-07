@@ -62,3 +62,5 @@
 ## -Finished 404 page
 ## -Finished not authorized vue
 ## -Added routes for both pages to router
+# Mar 29 - Apr 12
+## -Set up Decision Game web app for QA

@@ -1,3 +1,6 @@
+### Apr. 4, 2021 - Apr. 10, 2021
+- Testing DecisionGame project for QA
+
 ### Mar. 27, 2021 - Apr. 3, 2021
 - [fixed cart requests continuing after logout](https://github.com/SCCapstone/EZBag/issues/152)
 - [docker-ized the whole project](https://github.com/SCCapstone/EZBag/commit/536004713299bdefa8deb1aba9dea466c6b29ee1) 

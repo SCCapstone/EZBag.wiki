@@ -1,5 +1,8 @@
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-cwalmond)
+**Aril 12th - April 19th**
+
 **April 4th - April 11th**
+* Testing Decisions Game App for QA
 
 **March 27th - April 3rd**
 * Fixed the dynamic chart generation for the Sales Dashboard

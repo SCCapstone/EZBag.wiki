@@ -1,3 +1,6 @@
+### Apr. 11, 2021 - Apr. 18, 2021
+- Found and reported bugs for DecisionGame
+
 ### Apr. 4, 2021 - Apr. 10, 2021
 - Got cypress tests working with docker
 - Testing DecisionGame project for QA

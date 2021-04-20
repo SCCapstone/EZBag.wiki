@@ -1,4 +1,8 @@
+### Apr. 19, 2021 - Apr. 26, 2021
+- [Spruced up the login page and fixed #185](https://github.com/SCCapstone/EZBag/commit/ec8fd065a5b0b6d5e579d1b36b85dc889b420b1f)
+
 ### Apr. 11, 2021 - Apr. 18, 2021
+- [Migrated cypress to a docker container](https://github.com/SCCapstone/EZBag/commit/0e43609d47e2758e84f49a71d9da92dfc69444cb)
 - Found and reported bugs for DecisionGame
 
 ### Apr. 4, 2021 - Apr. 10, 2021

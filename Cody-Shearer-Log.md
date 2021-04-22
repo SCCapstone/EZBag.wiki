@@ -1,4 +1,6 @@
 ### Apr. 19, 2021 - Apr. 26, 2021
+- Made splash page for website milestone
+- [Spruced up registration page, fixed #181 and fixed #182](https://github.com/SCCapstone/EZBag/commit/b1436fdd6b9c167e81110fdfc1a10007ad1ba3b1)
 - [Spruced up the login page and fixed #185](https://github.com/SCCapstone/EZBag/commit/ec8fd065a5b0b6d5e579d1b36b85dc889b420b1f)
 
 ### Apr. 11, 2021 - Apr. 18, 2021

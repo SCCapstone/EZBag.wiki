@@ -1,5 +1,8 @@
 ## [Personal Research Repo](https://github.com/SCCapstone/m3-cwalmond)
-**Aril 12th - April 19th**
+**April 20th - April 27th**
+* Created and worked on final demo presentation with the team
+
+**April 12th - April 19th**
 * Started gathering information and content needed for the splash page of the webapp (Website milestone)
 * Fixed the character limit issues for the business name and address inputs on the Business Registration View
 * Fixed the phone number input to make sure it contains 10 digits on the Business Registration View

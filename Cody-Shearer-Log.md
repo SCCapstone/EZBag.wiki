@@ -1,4 +1,5 @@
 ### Apr. 19, 2021 - Apr. 26, 2021
+- Fixed our poor implementation of the [default application markup](https://vuetifyjs.com/en/components/application/#default-application-markup), allowing me to [decouple navigation bars from the views](https://github.com/SCCapstone/EZBag/commit/52654df9f35f677e6d7acceb23ef84f68d175357) (i.e. navigation bars are now siblings of views, rather than parents).
 - Made splash page for website milestone
 - [Spruced up registration page, fixed #181 and fixed #182](https://github.com/SCCapstone/EZBag/commit/b1436fdd6b9c167e81110fdfc1a10007ad1ba3b1)
 - [Spruced up the login page and fixed #185](https://github.com/SCCapstone/EZBag/commit/ec8fd065a5b0b6d5e579d1b36b85dc889b420b1f)

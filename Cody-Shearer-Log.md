@@ -1,4 +1,5 @@
 ### Apr. 19, 2021 - Apr. 26, 2021
+- [fixed docker networking for cypress](https://github.com/SCCapstone/EZBag/commit/44ec69da5a34f4b41e50ba7bd2eacddf7fc146d3)
 - [Fixed #196 and #187](https://github.com/SCCapstone/EZBag/commit/5ea1b1187f623dea4d6e3714e5797c05f3ee60ae) (added form input rules)
 - Dozens of aesthetic improvements, mostly related to the navigation bars and how views interact with them
 - Fixed our poor implementation of the [default application markup](https://vuetifyjs.com/en/components/application/#default-application-markup), allowing me to [decouple navigation bars from the views](https://github.com/SCCapstone/EZBag/commit/52654df9f35f677e6d7acceb23ef84f68d175357) (i.e. navigation bars are now siblings of views, rather than parents).

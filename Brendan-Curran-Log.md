@@ -64,3 +64,8 @@
 ## -Added routes for both pages to router
 # Mar 29 - Apr 12
 ## -Set up Decision Game web app for QA
+## -Looked for, found, and reported bugs in Decision Game
+# Apr 13 - Apr 26
+## -Worked on preventing scrolling in scanner view
+## -Collaborated with team to close QA issues
+## -Worked with team to create final video
